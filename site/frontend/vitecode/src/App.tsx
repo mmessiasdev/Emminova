@@ -20,8 +20,6 @@ import ProductsPage from './pages/ProductsPage';
 import { PageSeo } from './seo/PageSeo';
 
 
-
-
 const queryClient = new QueryClient();
 
 function ScrollToTop() {
