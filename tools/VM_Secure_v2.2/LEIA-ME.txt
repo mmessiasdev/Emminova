@@ -1,0 +1,17 @@
+VM SECURE v2.2 — ASSISTENTE OFFLINE
+
+1. Extraia todo o ZIP, abra index.html e mantenha assets na mesma pasta.
+2. Configure a VM, os projetos e relatórios. Na aba 07, carregue os campos de credenciais desejados.
+3. Autorize explicitamente o download com credenciais ou deixe desmarcado para gerar o pacote sem segredos.
+4. Abra o README.md do pacote personalizado e siga a instalação e os testes.
+
+ATENÇÃO: ZIPs com credenciais são LEGÍVEIS e NÃO criptografados. Use pasta privada e cofre, transfira por SSH, restrinja permissões e retire cópias temporárias. Não informe chaves privadas SSH. A página não guarda credenciais em armazenamento permanente, não envia dados, não autentica no Google e não executa comandos na VM. O token OAuth deve ser obtido pelo fluxo oficial. O instalador usa Rclone para ofuscar as senhas Crypt e não sobrescreve remotes existentes. SMTP dedicado usa msmtp e não altera o transporte global. Banco usa autenticação local por padrão ou senha opcional por projeto. Timers e projetos permanecem desabilitados; retenção é somente simulada.
+
+Arquivos legíveis em assets; templates.js e credentials-template.js são cópias para geração offline. Ao editar scripts, regenere os templates correspondentes. Consulte os guias do Rclone e msmtp se houver incompatibilidade de versão.
+
+08 · Usuários e acessos: gera roteiro de criação de contas Linux e roles PostgreSQL, com perfis e privilégios granulares, túnel SSH, DBeaver, validações e manutenção. Nenhuma senha nova é armazenada pelo módulo; use \password e passphrase interativamente. Não executa comandos na VM. Para Docker, confirme o IP de origem efetivamente observado pelo PostgreSQL antes de restringir pg_hba.conf. Os grants não revogam privilégios PUBLIC nem alteram ownership. A revogação e rollback são procedimentos opcionais de manutenção, não etapas a executar normalmente.
+
+NOVIDADES 2.2
+- Aba 08: um banco, vários bancos ou todos os bancos atuais da mesma instância PostgreSQL. Liste os bancos pelo botão de consulta; todos exige confirmação explícita e confere o inventário no PostgreSQL antes da criação e liberação de login. Não concede acesso a bancos futuros. O perfil e os schemas são comuns às bases escolhidas. Para outra instância, gere um roteiro separado.
+- Aba 09: recuperação SSH administrativa (Break Glass), com 15 etapas, checklists, comandos PowerShell/Bash e manual de referência completo em assets/Manual_Recuperacao_SSH.md. Não insira chaves privadas ou passphrases.
+- Testes da interface com scripts locais incorporados ao Chromium; acesso file:// bloqueado no ambiente de teste. Nenhuma execução em servidor real.
