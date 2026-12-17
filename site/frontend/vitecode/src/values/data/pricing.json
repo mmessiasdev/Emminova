@@ -1,0 +1,23 @@
+{
+  "title": "Quanto custa",
+  "description": "Cada produto tem seu próprio plano. Projetos sob demanda recebem proposta após a definição do escopo.",
+  "plan": {
+    "name": "Software sob demanda",
+    "badge": "Projeto sob demanda",
+    "description": "Um sistema criado pela {brandingName} para a rotina da sua empresa.",
+    "price": "",
+    "period": "",
+    "note": "Valor definido na proposta, conforme o escopo.",
+    "cta": "Pedir proposta",
+    "cta_link": "/contact",
+    "features": [
+      "Levantamento de requisitos",
+      "Sistema web, aplicativo ou integração",
+      "Entregas validadas pela sua equipe",
+      "Lançamento e suporte"
+    ]
+  },
+  "footer_note": "Prefere um sistema pronto?",
+  "footer_cta": "Conheça nossos produtos.",
+  "footer_link": "/produtos"
+}

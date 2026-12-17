@@ -1,0 +1,34 @@
+{
+  "navLinks": [
+    {
+      "label": "Produtos",
+      "href": "#produtos"
+    },
+    {
+      "label": "Software sob demanda",
+      "href": "/software-sob-demanda"
+    },
+    {
+      "label": "Como funciona",
+      "href": "#como-funciona"
+    },
+    {
+      "label": "Sobre nós",
+      "href": "#aboutus"
+    },
+    {
+      "label": "Ajuda",
+      "href": "/help"
+    }
+  ],
+  "ctaButtons": {
+    "primary": {
+      "label": "",
+      "path": "/app"
+    },
+    "secondary": {
+      "label": "",
+      "path": "loginRoute"
+    }
+  }
+}

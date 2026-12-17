@@ -1,0 +1,65 @@
+/* Trecho do titulo que alterna com `rotating_words` (RotatingHeroTitle). */
+
+.slot {
+  /* Bloco proprio: trocar a palavra nao empurra o resto do titulo. */
+  display: block;
+  min-height: 1.1em;
+}
+
+/* Palavras empilhadas na mesma celula: a altura e a da mais longa. */
+.stack {
+  display: grid;
+}
+
+.stack > * {
+  grid-area: 1 / 1;
+}
+
+.sizer {
+  visibility: hidden;
+}
+
+.word {
+  display: inline-block;
+  transition: opacity 0.26s, transform 0.26s;
+}
+
+.out {
+  opacity: 0;
+  transform: translateY(-0.25em);
+}
+
+.wordChunk {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.letter {
+  animation: rotatingLetter 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  display: inline-block;
+  white-space: pre;
+}
+
+@keyframes rotatingLetter {
+  from { filter: blur(6px); opacity: 0; transform: translateY(0.35em); }
+  to { filter: none; opacity: 1; transform: none; }
+}
+
+.srOnly {
+  clip: rect(0 0 0 0);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word {
+    transition: none;
+  }
+
+  .letter {
+    animation: none;
+  }
+}

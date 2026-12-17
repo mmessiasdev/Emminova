@@ -1,0 +1,32 @@
+{
+  "title": "O que a Emminova faz",
+  "items": [
+    {
+      "number": "01",
+      "title": "Produtos prontos para usar",
+      "label": "Produtos próprios",
+      "description": "Oito sistemas próprios para comunicação, vendas, operação, benefícios, mapas, atendimento, saúde e documentação.",
+      "image": "/images/site/produtos-emminova.webp",
+      "imageAlt": "Telas de produtos da Emminova",
+      "imagePos": "right"
+    },
+    {
+      "number": "02",
+      "title": "Software sob demanda",
+      "label": "Desenvolvimento",
+      "description": "Sistemas web e aplicativos para Android e iOS, criados para a rotina da sua empresa em entregas contínuas.",
+      "image": "/images/site/codigo.webp",
+      "imageAlt": "Programador desenvolvendo software sob demanda",
+      "imagePos": "left"
+    },
+    {
+      "number": "03",
+      "title": "Automações e integrações com IA",
+      "label": "Automação",
+      "description": "Fluxos que ligam seus sistemas, reduzem tarefas repetitivas e evitam erros manuais.",
+      "image": "/images/site/automacao.webp",
+      "imageAlt": "Fluxo de automação conectando sistemas",
+      "imagePos": "right"
+    }
+  ]
+}

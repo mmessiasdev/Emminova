@@ -1,0 +1,43 @@
+{
+  "eyebrow": "Perguntas frequentes",
+  "title": "Dúvidas sobre a {brandingName}",
+  "description": "O que as empresas mais perguntam sobre nossos produtos e sobre software sob demanda.",
+  "items": [
+    {
+      "question": "O que é a Emminova?",
+      "answer": "A Emminova é uma software house brasileira. Temos produtos próprios, prontos para usar, e desenvolvemos software sob demanda para empresas."
+    },
+    {
+      "question": "Quais são os produtos da Emminova?",
+      "answer": "EmmiPlay (digital signage para TVs), Emmiplace (loja online), Emmilitics (gestão operacional), Benefeer (clube de benefícios), EmmiMap (georreferenciamento), EmmiChat (atendimento no WhatsApp), Emmidoctor (acompanhamento clínico) e Emmidocs (documentação)."
+    },
+    {
+      "question": "Vocês desenvolvem software sob demanda?",
+      "answer": "Sim. Desenvolvemos sistemas web, aplicativos para Android e iOS, integrações e automações com IA. Você apresenta a necessidade, definimos o escopo juntos e enviamos a proposta."
+    },
+    {
+      "question": "É melhor um produto pronto ou um software sob demanda?",
+      "answer": "Se um produto pronto atende à sua rotina, ele começa a funcionar mais rápido. Quando o processo da empresa é específico, o software sob demanda evita adaptações. Também podemos partir de um produto nosso e desenvolver só o que falta."
+    },
+    {
+      "question": "Dá para integrar com o ERP que já uso?",
+      "answer": "Avaliamos a integração com o ERP e com outros sistemas da empresa durante a definição do escopo."
+    },
+    {
+      "question": "O sistema pode ter a marca da minha empresa?",
+      "answer": "Pode. Produtos como Emmilitics, Emmidocs, Emmiplace e Benefeer aceitam a identidade da empresa, e os projetos sob demanda são criados com a sua marca."
+    },
+    {
+      "question": "Quanto custa um software sob demanda?",
+      "answer": "Depende do escopo: telas, regras, integrações e prazo. Depois da primeira conversa, enviamos uma proposta com o que será entregue."
+    },
+    {
+      "question": "Como começo?",
+      "answer": "Fale com a gente pelo WhatsApp ou pelo formulário de contato. Conte o que sua empresa precisa e indicamos um produto pronto ou o caminho para desenvolver."
+    }
+  ],
+  "cta": {
+    "text": "Falar com a equipe",
+    "link": "/contact"
+  }
+}

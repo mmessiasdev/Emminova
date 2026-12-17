@@ -1,0 +1,424 @@
+{
+  "title": "Produtos prontos para usar",
+  "subtitle": "Software da Emminova",
+  "description": "Conheça nossos sistemas próprios, cada um para uma necessidade especifica. Escolha um produto e comece, ou peça uma adaptação sob demanda.",
+  "fixed": true,
+  "items": [
+    {
+      "id": "EmmiPlay",
+      "slug": "emmiplay",
+      "name": "EmmiPlay",
+      "description": "Plataforma de digital signage para criar, agendar e monitorar conteúdo em TVs e telas corporativas.",
+      "logo": "/images/logos/emmiplay.webp",
+      "image": "/images/produtos/emmiplay.webp",
+      "link": "https://emmiplay.emminova.com",
+      "tags": [
+        "Digital Signage",
+        "TV corporativa"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://docs.emminova.com/docs/4",
+      "page": {
+        "category": "Digital signage",
+        "headline": "Digital signage para TVs e telas corporativas",
+        "intro": "O EmmiPlay transforma qualquer tela em um canal de comunicação da empresa. Você monta a programação, agenda por filial ou setor e acompanha cada TV a partir de um único painel.",
+        "features": [
+          {
+            "title": "Grade de programação",
+            "description": "Monte playlists em uma interface de arrastar e soltar e agende por horário, filial e grupo de telas."
+          },
+          {
+            "title": "Continua rodando sem internet",
+            "description": "O conteúdo já baixado segue na tela durante quedas de conexão e sincroniza quando ela volta."
+          },
+          {
+            "title": "Power BI, YouTube e web na TV",
+            "description": "Exiba dashboards, vídeos e páginas web nas telas corporativas."
+          },
+          {
+            "title": "Google Drive e Google Sheets",
+            "description": "Pastas e planilhas alimentam as playlists automaticamente."
+          },
+          {
+            "title": "Editor de templates",
+            "description": "Crie peças com textos, imagens, vídeos e data e hora, sem conhecimento técnico."
+          },
+          {
+            "title": "Monitoramento das telas",
+            "description": "Veja o que cada TV está exibindo e se ela está online."
+          }
+        ],
+        "audience": [
+          "Empresas com várias filiais",
+          "Comunicação interna e endomarketing",
+          "Indústria e áreas operacionais com indicadores na TV",
+          "Lojas e recepções"
+        ]
+      }
+    },
+    {
+      "id": "emmiplace",
+      "slug": "emmiplace",
+      "name": "Emmiplace",
+      "description": "Crie a loja online da sua empresa com estoque, frete e pagamentos integrados, sem programar.",
+      "logo": "/images/logos/emmiplace.webp",
+      "image": "/images/produtos/emmiplace.webp",
+      "link": "https://emmiplace.emminova.com",
+      "tags": [
+        "E-commerce",
+        "Loja online"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://docs.emminova.com/docs/6",
+      "page": {
+        "category": "E-commerce",
+        "headline": "Loja online com a identidade da sua empresa",
+        "intro": "A Emmiplace coloca sua loja no ar sem programação. Você cadastra produtos e serviços, personaliza a vitrine com a sua marca e cuida de estoque, frete e equipe no mesmo painel.",
+        "features": [
+          {
+            "title": "Vitrine personalizada",
+            "description": "Cores, logo, banners, categorias e domínio próprio com a identidade da empresa."
+          },
+          {
+            "title": "Controle de estoque",
+            "description": "Entradas, saídas e disponibilidade de produtos físicos, além de produtos digitais e serviços."
+          },
+          {
+            "title": "Frete integrado",
+            "description": "Cálculo com várias transportadoras e etiquetas pelo Melhor Envio."
+          },
+          {
+            "title": "Pagamentos online",
+            "description": "O cliente compra e paga na própria loja."
+          },
+          {
+            "title": "Avaliações de clientes",
+            "description": "Receba avaliações dos produtos e serviços vendidos."
+          },
+          {
+            "title": "Equipe com permissões",
+            "description": "Convide colaboradores e defina o que cada um pode alterar."
+          }
+        ],
+        "audience": [
+          "Lojas físicas que querem vender online",
+          "Marcas e pequenos negócios",
+          "Prestadores de serviço",
+          "Empresas que vendem produtos digitais"
+        ]
+      }
+    },
+    {
+      "id": "Emmilitics",
+      "slug": "emmilitics",
+      "name": "Emmilitics",
+      "description": "Gestão operacional white-label para segurança do trabalho, frota, ativos, alojamentos e equipes, com BI.",
+      "logo": "/images/logos/emmilitics.webp",
+      "image": "/images/produtos/emmilitics.webp",
+      "link": "https://emmilitics.emminova.com",
+      "tags": [
+        "Gestão operacional",
+        "White-label"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://docs.emminova.com/docs/5",
+      "page": {
+        "category": "Gestão operacional",
+        "headline": "Gestão operacional em um app com a sua marca",
+        "intro": "O Emmilitics reúne as rotinas da operação em um único app, configurado com a identidade e as regras da sua empresa. A equipe registra tudo pelo celular e a gestão acompanha com BI.",
+        "features": [
+          {
+            "title": "Módulos prontos",
+            "description": "Segurança do trabalho, frota, alojamento, ativos, cursos, comunicados, colaboradores e vendas externas."
+          },
+          {
+            "title": "White-label",
+            "description": "Marca, fluxos, formulários e permissões configurados para a sua empresa."
+          },
+          {
+            "title": "Feito para o campo",
+            "description": "Checklists, ocorrências, evidências e assinaturas registrados pelo celular."
+          },
+          {
+            "title": "BI para decidir",
+            "description": "Indicadores da operação reunidos para a gestão."
+          },
+          {
+            "title": "Integração com o ERP",
+            "description": "Os módulos podem ser vinculados ao ERP principal da empresa."
+          },
+          {
+            "title": "Novos módulos sob demanda",
+            "description": "Se a sua rotina precisa de algo que não existe, desenvolvemos."
+          }
+        ],
+        "audience": [
+          "Construção civil e obras",
+          "Indústria",
+          "Empresas com equipes de campo",
+          "Operações com frota própria"
+        ]
+      }
+    },
+    {
+      "id": "Benefeer",
+      "slug": "benefeer",
+      "name": "Benefeer",
+      "description": "Clube de benefícios com a marca da sua empresa: cashback, descontos em lojas parceiras, cursos e vagas.",
+      "logo": "/images/logos/benefeer.webp",
+      "image": "/images/produtos/benefeer.webp",
+      "link": "https://benefeer.emminova.com",
+      "tags": [
+        "Clube de benefícios",
+        "Cashback"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://docs.emminova.com/docs/9",
+      "page": {
+        "category": "Clube de benefícios",
+        "headline": "Clube de benefícios para atrair e fidelizar clientes",
+        "intro": "Com o Benefeer, sua empresa oferece um clube de vantagens próprio. Clientes ganham cashback e descontos, lojas parceiras ganham vendas e a sua marca ganha recorrência.",
+        "features": [
+          {
+            "title": "Cashback e descontos",
+            "description": "O cliente compra na loja parceira e, depois da validação, recebe o valor na carteira do app."
+          },
+          {
+            "title": "Lojas locais e online",
+            "description": "Cadastre parceiros da sua região e lojas online com link próprio."
+          },
+          {
+            "title": "Carteira com saque por Pix",
+            "description": "Saldo, extrato e saque dentro do aplicativo."
+          },
+          {
+            "title": "Cursos e vagas de emprego",
+            "description": "Conteúdo e oportunidades que aumentam o valor do clube."
+          },
+          {
+            "title": "Operação com a sua marca",
+            "description": "Sua empresa vira um HUB, define campanhas e gerencia o clube pelo painel."
+          },
+          {
+            "title": "Planos gratuito e pagos",
+            "description": "Ofereça serviços exclusivos para clientes premium."
+          }
+        ],
+        "audience": [
+          "Provedores de internet que buscam um SVA",
+          "Empresas com base de assinantes",
+          "Redes de comércio local",
+          "Empresas que querem reduzir cancelamentos"
+        ]
+      }
+    },
+    {
+      "id": "EmmiMap",
+      "slug": "emmimap",
+      "name": "EmmiMap",
+      "description": "Mapeie redes de fibra, energia e água ou documente a cidade, com ocorrências por QR Code.",
+      "logo": "/images/logos/emmimap.webp",
+      "image": "/images/produtos/emmimap.webp",
+      "link": "https://emmimap.emminova.com",
+      "tags": [
+        "Georreferenciamento",
+        "Mapas"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://docs.emminova.com/docs/8",
+      "page": {
+        "category": "Georreferenciamento",
+        "headline": "Georreferenciamento de redes e cidades",
+        "intro": "O EmmiMap coloca sua rede ou sua cidade no mapa. Cada ponto é documentado, as ocorrências chegam por QR Code e a equipe de campo trabalha com a mesma informação do escritório.",
+        "features": [
+          {
+            "title": "Quatro soluções",
+            "description": "Fibra óptica, energia elétrica, saneamento e água, e prefeituras, cada uma com o vocabulário do setor."
+          },
+          {
+            "title": "Importação de KMZ",
+            "description": "Aproveite os mapas que você já tem e continue o trabalho na plataforma."
+          },
+          {
+            "title": "Editor de topologia",
+            "description": "Detalhe cada ponto da rede e registre fotos e informações."
+          },
+          {
+            "title": "Ocorrências por QR Code",
+            "description": "Quem está no local relata o problema e a equipe acompanha o histórico."
+          },
+          {
+            "title": "Busca no mapa",
+            "description": "Encontre itens, ruas, cidades e coordenadas."
+          },
+          {
+            "title": "Níveis de acesso",
+            "description": "Perfis de dono, administrador e colaborador."
+          }
+        ],
+        "audience": [
+          "Provedores de internet por fibra",
+          "Empresas de energia elétrica",
+          "Saneamento e abastecimento de água",
+          "Prefeituras"
+        ]
+      }
+    },
+    {
+      "id": "EmmiChat",
+      "slug": "emmichat",
+      "name": "EmmiChat",
+      "description": "Automatize o atendimento no WhatsApp com IA, agendamentos e controle de estoque.",
+      "logo": "/images/logos/emmichat.webp",
+      "image": "/images/produtos/emmichat.webp",
+      "link": "https://emmichat.emminova.com",
+      "tags": [
+        "WhatsApp",
+        "Automação"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://docs.emminova.com/docs/7",
+      "page": {
+        "category": "Atendimento e automação",
+        "headline": "Atendimento, agenda e vendas automáticas no WhatsApp",
+        "intro": "O EmmiChat atende, agenda e vende pelo WhatsApp enquanto sua equipe cuida do negócio. Os fluxos de conversa seguem o jeito da sua empresa e o estoque fica sob controle no mesmo sistema.",
+        "features": [
+          {
+            "title": "Agendamento automático",
+            "description": "Clientes marcam serviços e consultas a qualquer hora, com confirmação na conversa."
+          },
+          {
+            "title": "Fluxos personalizados",
+            "description": "Defina como a IA atende, oferece e conduz cada cliente."
+          },
+          {
+            "title": "Pagamentos na conversa",
+            "description": "Venda e receba pelo WhatsApp."
+          },
+          {
+            "title": "Estoque por lote e validade",
+            "description": "Rastreie entradas, saídas e vencimentos."
+          },
+          {
+            "title": "Painel de resultados",
+            "description": "Acompanhe faturamento, valor de estoque e desempenho."
+          },
+          {
+            "title": "Web e mobile",
+            "description": "Use no computador ou no celular."
+          }
+        ],
+        "audience": [
+          "Clínicas, salões e prestadores de serviço",
+          "Comércios com estoque",
+          "Empresas que vendem pelo WhatsApp",
+          "Equipes de atendimento enxutas"
+        ]
+      }
+    },
+    {
+      "id": "Emmidoctor",
+      "slug": "emmidoctor",
+      "name": "Emmidoctor",
+      "description": "Acompanhamento clínico que conecta clínicas, profissionais, pacientes e famílias.",
+      "logo": "/images/logos/emmidoctor.webp",
+      "image": "/images/produtos/emmidoctor.webp",
+      "link": "https://emmidoctor.emminova.com",
+      "tags": [
+        "Saúde",
+        "Clínicas"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://docs.emminova.com/docs/10",
+      "page": {
+        "category": "Saúde",
+        "headline": "Acompanhamento clínico em cada etapa do cuidado",
+        "intro": "O Emmidoctor reúne histórico clínico, exames, agenda e indicadores de saúde em um só lugar e aproxima clínicas, profissionais, pacientes e famílias.",
+        "features": [
+          {
+            "title": "Carteira de acompanhamento",
+            "description": "Consultas, exames, vacinas, ultrassons, medicamentos e documentos organizados."
+          },
+          {
+            "title": "Indicadores de saúde",
+            "description": "O paciente registra pressão, sono, humor e hidratação, e o médico vê a evolução em gráficos."
+          },
+          {
+            "title": "Agenda da clínica",
+            "description": "Consultas organizadas entre profissionais e pacientes."
+          },
+          {
+            "title": "Atendimentos ao vivo",
+            "description": "Transmissões de consultas e procedimentos para pessoas autorizadas."
+          },
+          {
+            "title": "Assistente com IA",
+            "description": "Tira dúvidas do dia a dia e lembra dos registros, sem substituir o médico."
+          },
+          {
+            "title": "Acesso controlado",
+            "description": "Cada clínica vê somente os pacientes vinculados a ela."
+          }
+        ],
+        "audience": [
+          "Clínicas e consultórios",
+          "Profissionais que atendem em mais de uma clínica",
+          "Acompanhamento de gestantes",
+          "Famílias e responsáveis por pacientes"
+        ]
+      }
+    },
+    {
+      "id": "Emmidocs",
+      "slug": "emmidocs",
+      "name": "Emmidocs",
+      "description": "Crie, organize e compartilhe a documentação e a base de conhecimento da sua empresa.",
+      "logo": "/images/logos/emmidocs.webp",
+      "image": "/images/produtos/emmidocs.webp",
+      "link": "https://emmidocs.emminova.com",
+      "tags": [
+        "Documentação",
+        "Base de conhecimento"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://docs.emminova.com/docs/3",
+      "page": {
+        "category": "Documentação",
+        "headline": "A documentação da sua empresa em um só lugar",
+        "intro": "Com o Emmidocs, manuais, processos e políticas deixam de ficar espalhados. A equipe escreve em um editor simples, organiza por tópicos e compartilha com quem precisa.",
+        "features": [
+          {
+            "title": "Editor visual e Markdown",
+            "description": "Escreva do jeito que preferir, com vídeos, alertas e blocos de código."
+          },
+          {
+            "title": "Exportação em PDF",
+            "description": "O documento sai formatado como aparece na tela."
+          },
+          {
+            "title": "Público ou interno",
+            "description": "Publique para clientes com um clique ou mantenha restrito à equipe."
+          },
+          {
+            "title": "Com a sua marca",
+            "description": "Logo, nome, descrição e domínio próprio."
+          },
+          {
+            "title": "Organização por tópicos",
+            "description": "Projetos divididos em tópicos, subtópicos e páginas."
+          },
+          {
+            "title": "Histórico de versões",
+            "description": "Acompanhe o que mudou em cada documento."
+          }
+        ],
+        "audience": [
+          "Equipes de software e produto",
+          "Empresas com processos e políticas internas",
+          "Times de suporte",
+          "Empresas que publicam manuais para clientes"
+        ]
+      }
+    }
+  ]
+}

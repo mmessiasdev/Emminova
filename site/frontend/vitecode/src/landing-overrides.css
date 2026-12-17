@@ -1,0 +1,111 @@
+/*
+ * Ajustes visuais do landing feitos por fora: src/system/landing não é alterado.
+ *
+ * Cards de produto: a captura do site (1200x750) aparece inteira, sem corte nem
+ * véu por cima, e o card encolhe para a altura do conteúdo.
+ */
+#produtos .group > div[class*="h-[480px]"] {
+  height: auto;
+}
+
+#produtos .group > div[class*="h-[480px]"] > div:first-child {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  overflow: visible;
+}
+
+/* Degradê que cobria a captura */
+#produtos .group > div[class*="h-[480px]"] > div:first-child > .bg-gradient-to-t {
+  display: none;
+}
+
+/* Etiquetas: saem de cima da captura e vão para o topo do texto */
+#produtos .group > div[class*="h-[480px]"] > div:first-child > div:last-child {
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  flex-wrap: nowrap;
+  padding: 1.25rem 1.5rem 0;
+}
+
+#produtos .group > div[class*="h-[480px]"] > div:first-child > div:last-child > span {
+  background: hsl(var(--primary) / 0.1);
+  color: hsl(var(--primary));
+  border-color: transparent;
+  white-space: nowrap;
+}
+
+#produtos .group > div[class*="h-[480px]"] > div:last-child {
+  margin-top: 0;
+  padding: 4rem 1.5rem 1.25rem;
+  border-top: 1px solid hsl(var(--border));
+}
+
+/* Logo ao lado do nome, para o card ficar mais baixo */
+#produtos .group > div[class*="h-[480px]"] > div:last-child {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.75rem;
+  align-content: start;
+}
+
+#produtos .group > div[class*="h-[480px]"] > div:last-child > * {
+  grid-column: 1 / -1;
+}
+
+#produtos .group > div[class*="h-[480px]"] > div:last-child > img {
+  grid-column: 1;
+  align-self: center;
+}
+
+#produtos .group > div[class*="h-[480px]"] > div:last-child > img + h3 {
+  grid-column: 2;
+  align-self: center;
+}
+
+/* Em card estreito cabe só uma etiqueta */
+#produtos .group {
+  container-type: inline-size;
+}
+
+@container (max-width: 330px) {
+  #produtos .group > div[class*="h-[480px]"] > div:first-child > div:last-child > span + span {
+    display: none;
+  }
+}
+
+/* No celular, a margem lateral do carrossel encolhia demais o card */
+@media (max-width: 767px) {
+  #produtos .flex:has(> .group) {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+/* Sem zoom na captura ao passar o mouse (o framer-motion anima via style inline) */
+#produtos .group > div[class*="h-[480px]"] > div:first-child > img {
+  transform: none !important;
+}
+
+/*
+ * Como funciona: a etapa ativa usava o fundo invertido (branco no tema escuro),
+ * com a descrição quase ilegível. Passa a usar um tom suave da cor da marca.
+ */
+#como-funciona button.bg-foreground {
+  background-color: hsl(var(--primary) / 0.14);
+  box-shadow: inset 0 0 0 1px hsl(var(--primary) / 0.4);
+}
+
+#como-funciona button.bg-foreground > div:first-child {
+  background-color: hsl(var(--primary));
+  color: #0b1220;
+}
+
+#como-funciona button.bg-foreground h3 {
+  color: hsl(var(--foreground));
+}
+
+#como-funciona button.bg-foreground p {
+  color: hsl(var(--foreground) / 0.75);
+}

@@ -1,0 +1,2307 @@
+/* theme3 - prancha tecnica (referencia visual: fttxmaps.com), com a paleta de branding.ts:
+   paleta clara por padrao e escura com a classe .dark, como os demais temas.
+   Linhas e textos secundarios sao derivados de foreground/background para continuarem legiveis.
+   Fibras e revelacao em useFiberBundle.ts / useTheme3Motion.ts; ilustracoes em Theme3Art.tsx.
+   Titulos usam a fonte de titulos do branding (branding.fonts.display) em caixa alta; uma
+   fonte condensada ali deixa o visual mais proximo da referencia. Rotulos usam mono do sistema. */
+
+.root {
+  /* Cores do branding.ts (landingPresentationStyle). */
+  --t3-paper: var(--landing-light-background);
+  --t3-paper-high: var(--landing-light-secondary);
+  --t3-ink: var(--landing-light-foreground);
+  --t3-accent: var(--landing-light-primary);
+  --t3-highlight: var(--landing-light-accent);
+  --t3-success: var(--landing-light-success);
+  --t3-warning: var(--landing-light-warning);
+  /* Texto sobre o botao de destaque. */
+  --t3-on-accent: var(--landing-light-on-primary);
+  /* Derivados (mesma paleta). */
+  --t3-grid: color-mix(in srgb, var(--t3-ink) 9%, var(--t3-paper));
+  --t3-rule: color-mix(in srgb, var(--t3-ink) 18%, var(--t3-paper));
+  --t3-ink-soft: color-mix(in srgb, var(--t3-ink) 70%, var(--t3-paper));
+  --t3-ink-faint: color-mix(in srgb, var(--t3-ink) 45%, var(--t3-paper));
+  --t3-accent-soft: color-mix(in srgb, var(--t3-accent) 16%, transparent);
+  /* Fibras, rotulos e diagramas alternam as cores do branding. */
+  --t3-fiber-0: var(--t3-accent);
+  --t3-fiber-1: var(--t3-highlight);
+  --t3-fiber-2: var(--t3-success);
+  --t3-fiber-3: var(--t3-warning);
+  --t3-fiber-4: var(--t3-ink-soft);
+  --t3-fiber-5: color-mix(in srgb, var(--t3-accent) 50%, var(--t3-highlight));
+  --t3-display: var(--font-display), system-ui, sans-serif;
+  --t3-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, Menlo, monospace;
+  --t3-max: 1120px;
+  --t3-gutter: 32px;
+  background:
+    radial-gradient(ellipse 80% 60% at 85% 0%, color-mix(in srgb, var(--t3-accent) 10%, transparent), transparent 70%),
+    var(--t3-paper);
+  color: var(--t3-ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  isolation: isolate;
+  min-height: 100vh;
+  overflow-x: clip;
+  position: relative;
+}
+
+:global(.dark) .root {
+  --t3-paper: var(--landing-dark-background);
+  --t3-paper-high: var(--landing-dark-secondary);
+  --t3-ink: var(--landing-dark-foreground);
+  --t3-accent: var(--landing-dark-primary);
+  --t3-highlight: var(--landing-dark-accent);
+  --t3-success: var(--landing-dark-success);
+  --t3-warning: var(--landing-dark-warning);
+  --t3-on-accent: var(--landing-dark-on-primary);
+}
+
+.root *,
+.root *::before,
+.root *::after {
+  box-sizing: border-box;
+}
+
+.root h1,
+.root h2,
+.root h3 {
+  margin: 0;
+}
+
+/* Links herdam a cor, exceto nas paginas avulsas (la valem as cores do Tailwind). */
+.root a:not(.page *) {
+  color: inherit;
+}
+
+.root img,
+.root video,
+.root iframe {
+  display: block;
+  max-width: 100%;
+}
+
+.mono {
+  font-family: var(--t3-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------ fundo, moldura e fibras */
+
+.backdrop {
+  height: 100vh;
+  inset: 0;
+  opacity: 0.55;
+  pointer-events: none;
+  position: fixed;
+  width: 100%;
+  z-index: -1;
+}
+
+.backdropLink {
+  fill: none;
+  stroke: var(--t3-rule);
+  stroke-width: 1;
+}
+
+.backdropNode {
+  fill: color-mix(in srgb, var(--t3-ink-soft) 55%, transparent);
+}
+
+.backdropHub {
+  animation: t3Pulse calc(3.4s / var(--motion-scale, 1)) ease-in-out infinite;
+  fill: color-mix(in srgb, var(--t3-accent) 60%, transparent);
+  stroke: color-mix(in srgb, var(--t3-accent) 35%, transparent);
+  stroke-width: 6;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes t3Pulse {
+  0%, 100% { opacity: 0.45; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.35); }
+}
+
+.frame {
+  border: 1px solid var(--t3-grid);
+  inset: 14px;
+  pointer-events: none;
+  position: fixed;
+  z-index: 70;
+}
+
+.frame::before,
+.frame::after {
+  border: 0 solid var(--t3-ink-faint);
+  content: "";
+  height: 14px;
+  position: absolute;
+  width: 14px;
+}
+
+.frame::before {
+  border-left-width: 1px;
+  border-top-width: 1px;
+  left: -1px;
+  top: -1px;
+}
+
+.frame::after {
+  border-bottom-width: 1px;
+  border-right-width: 1px;
+  bottom: -1px;
+  right: -1px;
+}
+
+.fibers {
+  left: 0;
+  overflow: visible;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+}
+
+.fibers :global(.t3-jacket) {
+  fill: var(--t3-paper-high);
+  stroke: var(--t3-rule);
+}
+
+.fibers :global(.t3-track) {
+  fill: none;
+  opacity: 0.16;
+  stroke-width: 1.3;
+}
+
+.fibers :global(.t3-core) {
+  fill: none;
+  stroke-dasharray: 1 1;
+  stroke-width: 1.3;
+}
+
+.fibers :global(.t3-tip) {
+  fill: none;
+  filter: drop-shadow(0 0 4px var(--t3-highlight));
+  stroke: var(--t3-highlight);
+  stroke-linecap: round;
+  stroke-width: 2.6;
+}
+
+.fibers :global(.t3-connector) {
+  opacity: 0.35;
+  transition: opacity 0.4s, filter 0.4s;
+}
+
+.fibers :global(.t3-connector.is-lit) {
+  filter: drop-shadow(0 0 5px currentColor);
+  opacity: 1;
+}
+
+.fibers :global(.t3-ferrule) {
+  fill: var(--t3-ink-faint);
+}
+
+/* Sem movimento as fibras ja nascem completas (o hook pinta o estado final). */
+
+/* ------------------------------------------------------------------ revelacao */
+
+[data-t3-reveal] {
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.root[data-t3-motion="on"] [data-t3-reveal]:not([data-visible="true"]) {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+/* ------------------------------------------------------------------ botoes */
+
+.buttonPrimary,
+.buttonSecondary {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  display: inline-flex;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 600;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0.6rem 1.35rem;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.buttonPrimary {
+  background: var(--t3-accent);
+  color: var(--t3-on-accent) !important;
+}
+
+.buttonPrimary:hover {
+  box-shadow: 0 0 0 4px var(--t3-accent-soft);
+}
+
+.buttonSecondary {
+  background: color-mix(in srgb, var(--t3-paper-high) 80%, transparent);
+  border-color: var(--t3-rule);
+}
+
+.buttonSecondary:hover {
+  border-color: var(--t3-ink-soft);
+}
+
+.buttonPrimary:focus-visible,
+.buttonSecondary:focus-visible,
+.root a:focus-visible,
+.root button:focus-visible {
+  outline: 2px solid var(--t3-accent);
+  outline-offset: 3px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.actionsCenter {
+  justify-content: center;
+}
+
+/* ------------------------------------------------------------------ header */
+
+/* Header sempre com fundo e acima da moldura e do feixe de fibras: o feixe "sai" de
+   baixo dele em vez de passar por cima do logo e do menu. */
+.header {
+  background: var(--t3-paper);
+  inset: 0 0 auto;
+  position: fixed;
+  transition: background-color 0.3s, border-color 0.3s;
+  z-index: 80;
+}
+
+.headerCompact {
+  backdrop-filter: blur(10px);
+  background: color-mix(in srgb, var(--t3-paper) 96%, transparent);
+  border-bottom: 1px solid var(--t3-grid);
+}
+
+.headerInner {
+  align-items: center;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: var(--t3-max);
+  min-height: 76px;
+  padding: 0 var(--t3-gutter);
+  transition: min-height 0.3s;
+}
+
+.headerCompact .headerInner {
+  min-height: 52px;
+}
+
+.brand {
+  align-items: center;
+  display: flex;
+  font-family: var(--t3-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  gap: 0.6rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.brand img {
+  border-radius: 8px;
+  height: 34px;
+  width: auto;
+}
+
+.headerCompact .brand img {
+  height: 26px;
+}
+
+.nav {
+  align-items: center;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav > a {
+  color: var(--t3-ink-soft);
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav > a:hover {
+  color: var(--t3-ink);
+}
+
+.navActions {
+  align-items: center;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.navActions .buttonPrimary,
+.navActions .buttonSecondary {
+  font-size: 0.85rem;
+  min-height: 36px;
+  padding: 0.35rem 1rem;
+}
+
+.menuButton {
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--t3-rule);
+  border-radius: 4px;
+  color: inherit;
+  cursor: pointer;
+  display: none;
+  height: 40px;
+  justify-content: center;
+  width: 40px;
+}
+
+.progress {
+  background: var(--t3-accent);
+  bottom: -1px;
+  height: 2px;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: opacity 0.3s;
+  width: 100%;
+}
+
+.headerCompact .progress {
+  opacity: 1;
+}
+
+/* ------------------------------------------------------------------ estrutura */
+
+.main {
+  position: relative;
+  z-index: 2;
+}
+
+.band + .band {
+  border-top: 1px solid var(--t3-grid);
+}
+
+.section {
+  margin: 0 auto;
+  max-width: var(--t3-max);
+  padding: clamp(4rem, 8vw, 6.5rem) var(--t3-gutter);
+}
+
+.label {
+  align-items: center;
+  color: var(--t3-tone, var(--t3-accent));
+  display: flex;
+  font-family: var(--t3-mono);
+  font-size: 0.75rem;
+  gap: 0.6rem;
+  letter-spacing: 0.2em;
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+}
+
+.label b {
+  font-weight: 500;
+}
+
+.labelLine {
+  background: currentColor;
+  display: inline-block;
+  height: 2px;
+  width: 22px;
+}
+
+.heading {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  max-width: 760px;
+}
+
+.headingCenter {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.headingCenter .label {
+  justify-content: center;
+}
+
+.heading h2,
+.memorial h2,
+.split h2,
+.closingTitle {
+  font-family: var(--t3-display);
+  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: 0.005em;
+  line-height: 1.02;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.root h2 em {
+  color: var(--t3-accent);
+  font-style: normal;
+}
+
+.lead {
+  color: var(--t3-ink-soft);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin: 1rem 0 0;
+  max-width: 62ch;
+}
+
+.headingCenter .lead {
+  margin-inline: auto;
+}
+
+/* ------------------------------------------------------------------ figuras */
+
+.figure {
+  background: var(--t3-paper-high);
+  border: 1px solid var(--t3-rule);
+  border-radius: 4px;
+  margin: 0;
+  padding: 10px;
+}
+
+.figureFrame {
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.figureFrame img,
+.figureFrame video,
+.figureFrame iframe {
+  aspect-ratio: var(--landing-media-ratio, 16 / 9);
+  border: 0;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.figure figcaption {
+  color: var(--t3-ink-soft);
+  font-family: var(--t3-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  padding: 0.85rem 0.35rem 0.2rem;
+  text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------ hero */
+
+.hero {
+  margin: 0 auto;
+  max-width: var(--t3-max);
+  padding: 128px var(--t3-gutter) 0;
+  position: relative;
+}
+
+.heroGrid {
+  align-items: center;
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+}
+
+.badge {
+  border: 1px solid var(--t3-accent);
+  color: var(--t3-ink-soft);
+  display: inline-block;
+  font-family: var(--t3-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  line-height: 1.5;
+  margin: 0 0 1.75rem 4px;
+  outline: 1px solid color-mix(in srgb, var(--t3-accent) 60%, transparent);
+  outline-offset: 3px;
+  padding: 0.45rem 0.85rem;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: var(--t3-display);
+  font-size: clamp(2.4rem, 4.6vw, 3.75rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 0.98;
+  max-width: 17ch;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.heroLead {
+  border-left: 2px solid var(--t3-accent);
+  color: var(--t3-ink-soft);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin: 1.5rem 0 0;
+  max-width: 54ch;
+  padding-left: 0.9rem;
+}
+
+.heroFigure {
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.7);
+}
+
+.heroCenter .heroGrid {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  text-align: center;
+}
+
+.heroCenter .heroCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heroCenter .heroLead {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.heroCenter .heroFigure {
+  max-width: 820px;
+  width: 100%;
+}
+
+/* Imagem lateral (side_image): sempre ao lado dos textos, mesmo com text_align center. */
+.heroHasSide .heroGrid {
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  justify-items: stretch;
+}
+
+.heroSide {
+  --hotspot-accent: var(--t3-accent);
+  --hotspot-on-accent: var(--t3-on-accent);
+  --hotspot-surface: var(--t3-paper-high);
+  --hotspot-text: var(--t3-ink);
+  --hotspot-border: var(--t3-rule);
+}
+
+.heroSide figcaption {
+  margin-top: 0;
+}
+
+/* Esquema de rede aerea (Theme3Schematic.tsx). Um ciclo unico (--t3-cycle) sincroniza o
+   pulso no cabo, os equipamentos que acendem, o drop e a janela da casa. */
+.schematic {
+  --t3-cycle: calc(6.5s / var(--motion-scale, 1));
+  color: var(--t3-ink);
+  display: block;
+  margin: clamp(2rem, 5vw, 3.5rem) auto 0;
+  max-width: var(--t3-max);
+  overflow: visible;
+  width: 100%;
+}
+
+.scGround {
+  stroke: color-mix(in srgb, var(--t3-ink) 55%, transparent);
+  stroke-width: 1.4;
+}
+
+.scGroundFill {
+  color: var(--t3-ink);
+}
+
+.scPole path,
+.scPole rect {
+  fill: color-mix(in srgb, var(--t3-ink) 62%, var(--t3-paper));
+}
+
+.scInsulator {
+  fill: var(--t3-paper);
+  stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent);
+  stroke-width: 1.1;
+}
+
+.scClamp,
+.scGuy {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 45%, transparent);
+  stroke-width: 1;
+}
+
+.scGuy {
+  stroke-dasharray: 3 3;
+}
+
+.scBuilding > path {
+  fill: var(--t3-paper-high);
+  stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent);
+  stroke-linejoin: round;
+  stroke-width: 1.4;
+}
+
+.scRack {
+  fill: var(--t3-paper);
+  stroke: color-mix(in srgb, var(--t3-ink) 55%, transparent);
+  stroke-width: 1.1;
+}
+
+.scRackLine {
+  stroke: color-mix(in srgb, var(--t3-ink) 45%, transparent);
+  stroke-width: 2;
+}
+
+.scDoor,
+.scDoorHouse {
+  fill: color-mix(in srgb, var(--t3-ink) 18%, var(--t3-paper));
+  stroke: color-mix(in srgb, var(--t3-ink) 55%, transparent);
+  stroke-width: 1;
+}
+
+/* LEDs do rack: piscam sem parar enquanto o POP esta ligado. */
+.scLed {
+  animation: scBlink 1.4s steps(2, jump-none) infinite;
+  fill: var(--t3-success);
+}
+
+@keyframes scBlink {
+  0% { opacity: 1; }
+  100% { opacity: 0.25; }
+}
+
+.scMessenger {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 40%, transparent);
+  stroke-width: 1;
+}
+
+.scCable {
+  fill: none;
+  stroke: var(--t3-accent);
+  stroke-linecap: round;
+  stroke-width: 3;
+}
+
+/* Fio de espinamento enrolando o cabo no mensageiro. */
+.scLashing {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-paper) 70%, transparent);
+  stroke-dasharray: 1.2 6;
+  stroke-width: 3;
+}
+
+.scDrop {
+  fill: none;
+  stroke: var(--t3-success);
+  stroke-linecap: round;
+  stroke-width: 1.8;
+}
+
+.scDevice rect {
+  animation: scDeviceLit var(--t3-cycle) ease-out infinite;
+  /* Atraso definido no grupo (posicao do equipamento no cabo). */
+  animation-delay: inherit;
+  fill: var(--t3-paper-high);
+  stroke: color-mix(in srgb, var(--t3-ink) 75%, transparent);
+  stroke-width: 1.4;
+}
+
+.scDeviceLine {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 55%, transparent);
+  stroke-width: 1.1;
+}
+
+@keyframes scDeviceLit {
+  0% {
+    fill: color-mix(in srgb, var(--t3-highlight) 55%, var(--t3-paper-high));
+    filter: drop-shadow(0 0 6px var(--t3-highlight));
+    stroke: var(--t3-highlight);
+  }
+  14%, 100% {
+    fill: var(--t3-paper-high);
+    filter: none;
+    stroke: color-mix(in srgb, var(--t3-ink) 75%, transparent);
+  }
+}
+
+.scPort {
+  fill: var(--t3-success);
+}
+
+.scReserve {
+  fill: none;
+  stroke: var(--t3-accent);
+  stroke-width: 1.6;
+}
+
+.scHouse > path:first-child {
+  fill: var(--t3-paper-high);
+  stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent);
+  stroke-linejoin: round;
+  stroke-width: 1.4;
+}
+
+.scRoof {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 80%, transparent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+/* Janela e ONT acendem quando o sinal chega pelo drop. */
+.scWindow,
+.scOnt {
+  animation: scHomeLit var(--t3-cycle) ease-in-out infinite;
+  fill: color-mix(in srgb, var(--t3-ink) 12%, var(--t3-paper));
+  stroke: color-mix(in srgb, var(--t3-ink) 55%, transparent);
+  stroke-width: 1;
+}
+
+@keyframes scHomeLit {
+  0%, 16% { fill: color-mix(in srgb, var(--t3-ink) 12%, var(--t3-paper)); filter: none; }
+  20%, 58% { fill: var(--t3-highlight); filter: drop-shadow(0 0 6px var(--t3-highlight)); }
+  72%, 100% { fill: color-mix(in srgb, var(--t3-ink) 12%, var(--t3-paper)); filter: none; }
+}
+
+/* Pulso: cabeca curta e brilhante + cauda mais longa e fraca. pathLength = 100. */
+.scPulse {
+  animation: scTrunk var(--t3-cycle) cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  fill: none;
+  filter: drop-shadow(0 0 5px var(--t3-highlight));
+  stroke: var(--t3-highlight);
+  stroke-dasharray: 3 400;
+  stroke-dashoffset: 3;
+  stroke-linecap: round;
+  stroke-width: 3.4;
+}
+
+.scPulseTail {
+  animation-name: scTrunkTail;
+  filter: none;
+  opacity: 0.45;
+  stroke-dasharray: 16 400;
+  stroke-dashoffset: 16;
+  stroke-width: 2.6;
+}
+
+@keyframes scTrunk {
+  0% { opacity: 1; stroke-dashoffset: 3; }
+  55% { opacity: 1; stroke-dashoffset: -100; }
+  56%, 100% { opacity: 0; stroke-dashoffset: -100; }
+}
+
+@keyframes scTrunkTail {
+  0% { opacity: 0.45; stroke-dashoffset: 16; }
+  55% { opacity: 0.45; stroke-dashoffset: -87; }
+  60%, 100% { opacity: 0; stroke-dashoffset: -100; }
+}
+
+.scPulseDrop {
+  animation-name: scDropPulse;
+  stroke-width: 2.6;
+}
+
+.scPulseDrop.scPulseTail {
+  animation-name: scDropTail;
+}
+
+@keyframes scDropPulse {
+  0% { opacity: 1; stroke-dashoffset: 3; }
+  18% { opacity: 1; stroke-dashoffset: -100; }
+  19%, 100% { opacity: 0; stroke-dashoffset: -100; }
+}
+
+@keyframes scDropTail {
+  0% { opacity: 0.45; stroke-dashoffset: 16; }
+  18% { opacity: 0.45; stroke-dashoffset: -87; }
+  22%, 100% { opacity: 0; stroke-dashoffset: -100; }
+}
+
+.scLabel {
+  fill: var(--t3-ink-soft);
+  font-family: var(--t3-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+.scDimension line {
+  stroke: color-mix(in srgb, var(--t3-ink) 50%, transparent);
+  stroke-width: 1;
+}
+
+/* Esquemas por tipo de landing (schematics/): energia, agua e cidade. Mesmo ciclo do de fibra. */
+.schematic .scBuilding > rect:not([class]) {
+  fill: var(--t3-paper-high);
+  stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent);
+  stroke-width: 1.4;
+}
+
+.schematic .scFence {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 45%, transparent);
+  stroke-dasharray: 2 4;
+  stroke-width: 1.2;
+}
+
+.schematic .scGantry {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 62%, var(--t3-paper));
+  stroke-linecap: round;
+  stroke-width: 2.4;
+}
+
+.scInsulatorBody {
+  fill: color-mix(in srgb, var(--t3-ink) 45%, var(--t3-paper));
+}
+
+/* Fases de tras da media tensao: mais finas e apagadas que a da frente. */
+.scPhase {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-accent) 45%, transparent);
+  stroke-width: 1.6;
+}
+
+.scLowVoltage {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 55%, transparent);
+  stroke-dasharray: 8 3;
+  stroke-width: 2.4;
+}
+
+.scMeter {
+  animation: scHomeLit var(--t3-cycle) ease-in-out infinite;
+  fill: var(--t3-paper-high);
+  stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent);
+  stroke-width: 1.2;
+}
+
+/* Agua: corte do solo, tubo com parede e interior, agua correndo e a frente de agua. */
+.scSoil {
+  fill: color-mix(in srgb, var(--t3-ink) 5%, transparent);
+}
+
+.scTrench {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 22%, transparent);
+  stroke-dasharray: 2 5;
+  stroke-width: 1;
+}
+
+.schematic .scWaterLevel {
+  animation: scTankLevel calc(var(--t3-cycle) * 2) ease-in-out infinite;
+  fill: color-mix(in srgb, var(--t3-accent) 35%, transparent);
+  stroke: none;
+  transform-box: fill-box;
+  transform-origin: bottom;
+}
+
+.schematic .scWaterWave {
+  fill: none;
+  stroke: var(--t3-accent);
+  stroke-width: 1.4;
+}
+
+@keyframes scTankLevel {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.82); }
+}
+
+.scPipeWall,
+.scPipeBore,
+.scFlow {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.scPipeWall {
+  stroke: color-mix(in srgb, var(--t3-ink) 55%, transparent);
+  stroke-width: 11;
+}
+
+.scPipeBore {
+  stroke: var(--t3-paper);
+  stroke-width: 7;
+}
+
+.scFlow {
+  animation: scFlow 1.2s linear infinite;
+  stroke: color-mix(in srgb, var(--t3-accent) 70%, transparent);
+  stroke-dasharray: 6 9;
+  stroke-width: 3;
+}
+
+@keyframes scFlow {
+  to { stroke-dashoffset: -15; }
+}
+
+.scPipeCap {
+  stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent);
+  stroke-width: 3;
+}
+
+.scValve {
+  fill: var(--t3-paper-high);
+  stroke: color-mix(in srgb, var(--t3-ink) 75%, transparent);
+  stroke-linejoin: round;
+  stroke-width: 1.4;
+}
+
+.scPulse.scWaterFront {
+  stroke-width: 4.4;
+}
+
+/* Cidade: arvore, banco, bandeira, luminaria, ligacoes e etiquetas de QR Code. */
+.scTree circle {
+  fill: color-mix(in srgb, var(--t3-success) 22%, var(--t3-paper-high));
+  stroke: color-mix(in srgb, var(--t3-success) 70%, transparent);
+  stroke-width: 1.3;
+}
+
+.scTrunk,
+.scBench {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-ink) 60%, transparent);
+  stroke-linecap: round;
+  stroke-width: 2.2;
+}
+
+.scTrunk {
+  stroke-width: 4;
+}
+
+.schematic .scFlag {
+  fill: var(--t3-accent);
+  stroke: none;
+}
+
+.scLamp {
+  animation: scHomeLit var(--t3-cycle) ease-in-out infinite;
+  fill: color-mix(in srgb, var(--t3-ink) 12%, var(--t3-paper));
+  stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent);
+  stroke-width: 1.2;
+}
+
+.scLink {
+  fill: none;
+  stroke: color-mix(in srgb, var(--t3-accent) 55%, transparent);
+  stroke-dasharray: 4 5;
+  stroke-width: 1.4;
+}
+
+.scQrPlate {
+  animation: scQrLit var(--t3-cycle) ease-out infinite;
+  animation-delay: inherit;
+  fill: var(--t3-paper-high);
+  stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent);
+  stroke-width: 1.3;
+}
+
+.scQrInk {
+  fill: var(--t3-ink);
+}
+
+.scQrPaper {
+  fill: var(--t3-paper-high);
+}
+
+.scQrStake {
+  stroke: color-mix(in srgb, var(--t3-ink) 55%, transparent);
+  stroke-width: 2;
+}
+
+/* Linha de varredura: desce pela etiqueta quando o relato passa por ela. */
+.scQrScan {
+  animation: scQrScan var(--t3-cycle) ease-in-out infinite;
+  animation-delay: inherit;
+  fill: var(--t3-highlight);
+  filter: drop-shadow(0 0 4px var(--t3-highlight));
+  opacity: 0;
+}
+
+@keyframes scQrLit {
+  0% { filter: drop-shadow(0 0 7px var(--t3-highlight)); stroke: var(--t3-highlight); }
+  16%, 100% { filter: none; stroke: color-mix(in srgb, var(--t3-ink) 70%, transparent); }
+}
+
+@keyframes scQrScan {
+  0% { opacity: 1; transform: translateY(0); }
+  12% { opacity: 1; transform: translateY(24px); }
+  13%, 100% { opacity: 0; transform: translateY(24px); }
+}
+
+/* Sem movimento: desenho completo e parado, sem pulso; equipamentos e casa apagados. */
+.root[data-t3-motion="off"] .scPulse,
+.root[data-t3-motion="off"] .scQrScan {
+  display: none;
+}
+
+.root[data-t3-motion="off"] .scLed,
+.root[data-t3-motion="off"] .scDevice rect,
+.root[data-t3-motion="off"] .scWindow,
+.root[data-t3-motion="off"] .scOnt,
+.root[data-t3-motion="off"] .scMeter,
+.root[data-t3-motion="off"] .scLamp,
+.root[data-t3-motion="off"] .scFlow,
+.root[data-t3-motion="off"] .scWaterLevel,
+.root[data-t3-motion="off"] .scQrPlate {
+  animation: none;
+}
+
+/* ------------------------------------------------------------------ logos */
+
+.logos {
+  margin: 0 auto;
+  max-width: var(--t3-max);
+  padding: clamp(3rem, 6vw, 4.5rem) var(--t3-gutter);
+}
+
+.logosTitle {
+  color: var(--t3-ink-soft);
+  font-family: var(--t3-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  margin: 0 0 1.75rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.marquee {
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  overflow: hidden;
+}
+
+.marqueeTrack {
+  animation: t3Marquee calc(36s / var(--motion-scale, 1)) linear infinite;
+  display: flex;
+  gap: 1.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: max-content;
+}
+
+.marquee:hover .marqueeTrack {
+  animation-play-state: paused;
+}
+
+@keyframes t3Marquee {
+  to { transform: translateX(calc(-50% - 0.875rem)); }
+}
+
+.logoGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.logoItem {
+  align-items: center;
+  background: var(--t3-paper-high);
+  border: 1px solid var(--t3-rule);
+  border-radius: 14px;
+  display: flex;
+  font-family: var(--t3-display);
+  font-size: 0.95rem;
+  height: 80px;
+  justify-content: center;
+  letter-spacing: 0.04em;
+  min-width: 80px;
+  padding: 0 1.1rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.logoItem img {
+  max-height: 56px;
+  object-fit: contain;
+  width: auto;
+}
+
+/* ------------------------------------------------------------------ produtos (abas) */
+
+.tabsLayout {
+  align-items: start;
+  display: grid;
+  gap: clamp(2rem, 5vw, 3.5rem);
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+}
+
+.tabList {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.tab {
+  background: transparent;
+  border: 1px solid transparent;
+  border-left: 2px solid var(--t3-grid);
+  border-radius: 0 4px 4px 0;
+  color: var(--t3-ink-soft);
+  cursor: pointer;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.85rem 1rem;
+  text-align: left;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.tab:hover {
+  color: var(--t3-ink);
+}
+
+.tab[aria-selected="true"] {
+  background: var(--t3-paper-high);
+  border-color: var(--t3-rule);
+  border-left-color: var(--t3-accent);
+  color: var(--t3-ink);
+}
+
+.tabPanel {
+  display: grid;
+  gap: 1.1rem;
+}
+
+@media (min-width: 1024px) and (min-height: 600px) {
+  .tabsLayout[data-fixed="true"] .tabList {
+    gap: clamp(3rem, 12vh, 8rem);
+    padding-bottom: 30vh;
+  }
+
+  .tabsLayout[data-fixed="true"] .tabPanel {
+    position: sticky;
+    top: 5rem;
+    min-height: calc(100vh - 6rem);
+    align-content: center;
+  }
+}
+
+.panelText {
+  color: var(--t3-ink-soft);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tags li {
+  border: 1px solid var(--t3-rule);
+  border-radius: 3px;
+  color: var(--t3-ink-soft);
+  font-family: var(--t3-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  padding: 0.3rem 0.6rem;
+  text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------ como funciona (linhas) */
+
+.rows {
+  display: grid;
+  gap: clamp(2.5rem, 6vw, 4.5rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.row {
+  align-items: center;
+  display: grid;
+  gap: clamp(1.75rem, 5vw, 3.5rem);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+}
+
+.rowFlip > :first-child {
+  order: 2;
+}
+
+.rowCopy {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.rowCopy .mono {
+  color: var(--t3-accent);
+}
+
+.rowCopy h3 {
+  font-family: var(--t3-display);
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.rowCopy p {
+  color: var(--t3-ink-soft);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ------------------------------------------------------------------ memorial (beneficios) */
+
+.memorial {
+  background: color-mix(in srgb, var(--t3-paper-high) 85%, transparent);
+  border: 1px solid var(--t3-rule);
+  border-left: 3px solid var(--t3-accent);
+  border-radius: 6px;
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+}
+
+.memorialLead {
+  color: var(--t3-ink-soft);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin: 1rem 0 0;
+  max-width: 70ch;
+}
+
+.dashed {
+  border: 0;
+  border-top: 1px dashed var(--t3-rule);
+  margin: 1.75rem 0;
+}
+
+.memorialGrid {
+  display: grid;
+  gap: 1.75rem 2.25rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.memorialItem h3 {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: var(--t3-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  gap: 0.45rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+}
+
+.memorialItem h3 .mono {
+  color: var(--t3-accent);
+  font-size: inherit;
+}
+
+.memorialItem p {
+  color: var(--t3-ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.icon {
+  color: var(--t3-highlight);
+  display: inline-flex;
+}
+
+.icon svg {
+  height: 16px;
+  width: 16px;
+}
+
+/* ------------------------------------------------------------------ depoimentos */
+
+.quotes {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.quote {
+  background: var(--t3-paper-high);
+  border: 1px solid var(--t3-rule);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  justify-content: space-between;
+  margin: 0;
+  padding: 1.5rem;
+}
+
+.quote blockquote {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.quote blockquote::before {
+  color: var(--t3-accent);
+  content: "\201C";
+  font-family: var(--t3-display);
+  font-size: 1.6rem;
+  line-height: 0;
+  margin-right: 0.2rem;
+  vertical-align: -0.35em;
+}
+
+.quote figcaption {
+  border-top: 1px dashed var(--t3-rule);
+  display: grid;
+  gap: 0.15rem;
+  padding-top: 0.9rem;
+}
+
+.quote figcaption strong {
+  font-size: 0.95rem;
+}
+
+.quote figcaption span {
+  color: var(--t3-ink-soft);
+  font-family: var(--t3-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------ video */
+
+.videoWrap {
+  margin: 0 auto;
+  max-width: min(100%, 760px, 110vh);
+}
+
+/* ------------------------------------------------------------------ sobre */
+
+.split {
+  align-items: center;
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.underlined {
+  display: inline-block;
+  padding-bottom: 0.6rem;
+  position: relative;
+}
+
+.scribble {
+  bottom: -2px;
+  height: 12px;
+  left: 0;
+  position: absolute;
+  width: min(100%, 260px);
+}
+
+.scribble path {
+  fill: none;
+  stroke: var(--t3-highlight);
+  stroke-linecap: round;
+  stroke-width: 2.4;
+}
+
+.root[data-t3-motion="on"] .scribble path {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+}
+
+.root[data-t3-motion="on"] [data-visible="true"] .scribble path {
+  animation: t3Draw 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+}
+
+@keyframes t3Draw {
+  to { stroke-dashoffset: 0; }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.75rem;
+}
+
+.chips .buttonSecondary,
+.chips .buttonPrimary {
+  font-family: var(--t3-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  min-height: 34px;
+  padding: 0.3rem 0.85rem;
+  text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------ fechamento */
+
+.closing {
+  align-items: center;
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+}
+
+.closingTitle {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+}
+
+.diagramFrame {
+  background: color-mix(in srgb, var(--t3-paper-high) 70%, transparent);
+  border: 1px solid var(--t3-rule);
+  border-radius: 4px;
+}
+
+.diagram {
+  display: block;
+  width: 100%;
+}
+
+.diagramGrid {
+  stroke: var(--t3-grid);
+  stroke-width: 1;
+}
+
+.diagramToolbar,
+.diagramBox,
+.diagramSplitter {
+  fill: var(--t3-paper-high);
+  stroke: var(--t3-rule);
+  stroke-width: 1;
+}
+
+.diagramClient {
+  fill: var(--t3-paper-high);
+  stroke: var(--t3-highlight);
+  stroke-width: 1.5;
+}
+
+.diagramToolbarText,
+.diagramBoxTitle {
+  fill: var(--t3-ink);
+  font-family: var(--t3-mono);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.diagramMutedText {
+  fill: var(--t3-ink-soft);
+  font-family: var(--t3-mono);
+  font-size: 7px;
+}
+
+.diagramPort {
+  fill: var(--t3-paper-high);
+  stroke-width: 2;
+}
+
+.diagramCable {
+  fill: none;
+  stroke: var(--t3-rule);
+  stroke-width: 3;
+}
+
+.diagramSignal {
+  animation: t3Signal calc(3.6s / var(--motion-scale, 1)) linear infinite;
+  fill: none;
+  stroke: var(--t3-accent);
+  stroke-dasharray: 18 82;
+  stroke-dashoffset: 100;
+  stroke-linecap: round;
+  stroke-width: 3;
+}
+
+.root[data-t3-motion="off"] .diagramSignal {
+  animation: none;
+  stroke-dasharray: none;
+  stroke-dashoffset: 0;
+  opacity: 0.6;
+}
+
+.diagramNode {
+  animation: t3Pulse calc(3.6s / var(--motion-scale, 1)) ease-in-out infinite;
+  fill: var(--t3-paper);
+  stroke-width: 2.4;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.tone_green { stroke: var(--t3-success); }
+.tone_yellow { stroke: var(--t3-highlight); }
+.tone_blue { stroke: var(--t3-accent); }
+.tone_pink { stroke: var(--t3-warning); }
+
+.diagramSplice {
+  stroke-width: 3;
+}
+
+.diagramPop {
+  fill: var(--t3-paper);
+  stroke: var(--t3-accent);
+  stroke-width: 2.4;
+}
+
+/* ------------------------------------------------------------------ rodape */
+
+.footer {
+  border-top: 1px solid var(--t3-grid);
+  margin-top: clamp(2rem, 4vw, 3rem);
+  padding: 2rem var(--t3-gutter) 3rem;
+  position: relative;
+  text-align: center;
+  z-index: 2;
+}
+
+.footerRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin: 0 auto;
+  max-width: var(--t3-max);
+  text-align: left;
+}
+
+.footerBrand {
+  align-items: center;
+  display: flex;
+  font-family: var(--t3-display);
+  font-size: 1.1rem;
+  gap: 0.5rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.footerBrand img {
+  height: 24px;
+  width: auto;
+}
+
+.footerRow nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.4rem;
+}
+
+.footerRow nav a {
+  color: var(--t3-ink-soft);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.footerRow nav a:hover {
+  color: var(--t3-ink);
+}
+
+.copyright {
+  color: var(--t3-ink-faint);
+  font-size: 0.82rem;
+}
+
+.toTop {
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--t3-rule);
+  border-radius: 999px;
+  color: var(--t3-ink-soft);
+  cursor: pointer;
+  display: inline-flex;
+  font-family: var(--t3-mono);
+  font-size: 0.8rem;
+  gap: 0.4rem;
+  margin-top: 1.75rem;
+  padding: 0.5rem 1.1rem;
+}
+
+.toTop:hover {
+  color: var(--t3-ink);
+}
+
+/* ------------------------------------------------------------------ tablet */
+
+@media (max-width: 1024px) {
+  .memorialGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .menuButton {
+    display: inline-flex;
+  }
+
+  .nav {
+    align-items: stretch;
+    background: var(--t3-paper);
+    border-bottom: 1px solid var(--t3-grid);
+    display: none;
+    flex-direction: column;
+    gap: 0.25rem;
+    inset: 52px 0 auto;
+    max-height: calc(100svh - 52px);
+    overflow-y: auto;
+    padding: 0.75rem var(--t3-gutter) 1.5rem;
+    position: fixed;
+  }
+
+  .navOpen {
+    display: flex;
+  }
+
+  .nav > a {
+    border-bottom: 1px solid var(--t3-grid);
+    color: var(--t3-ink);
+    padding: 0.85rem 0;
+  }
+
+  .navActions {
+    flex-direction: column;
+    margin-top: 0.75rem;
+  }
+
+  .navActions .buttonPrimary,
+  .navActions .buttonSecondary {
+    min-height: 44px;
+    width: 100%;
+  }
+
+  .heroGrid,
+  .heroHasSide .heroGrid,
+  .tabsLayout,
+  .row,
+  .split,
+  .closing {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rowFlip > :first-child {
+    order: 0;
+  }
+}
+
+/* ------------------------------------------------------------------ mobile */
+
+@media (max-width: 640px) {
+  .root {
+    --t3-gutter: 20px;
+  }
+
+  .frame {
+    inset: 6px;
+  }
+
+  .hero {
+    padding-top: 104px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.1rem, 10.5vw, 2.6rem);
+  }
+
+  .memorialGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .actions > a {
+    flex: 1 1 auto;
+  }
+
+  .footerRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdropHub,
+  .scPulse,
+  .scLed,
+  .scDevice rect,
+  .scWindow,
+  .scOnt,
+  .scMeter,
+  .scLamp,
+  .scFlow,
+  .scWaterLevel,
+  .scQrPlate,
+  .scQrScan,
+  .marqueeTrack,
+  .diagramSignal,
+  .diagramNode {
+    animation: none;
+  }
+}
+
+/* ------------------------------------------------------------------ perguntas frequentes */
+
+.faqList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.faqQuestion {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  gap: 1rem;
+  text-align: left;
+  width: 100%;
+}
+
+.faqQuestion > span:not([aria-hidden]) {
+  flex: 1;
+}
+
+.faqIcon {
+  align-items: center;
+  display: inline-flex;
+  flex: none;
+  justify-content: center;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.3s, color 0.3s;
+}
+
+/* So o "+" gira (vira "x"); a moldura do icone fica parada. */
+.faqIcon svg {
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.faqQuestion[data-open="true"] .faqIcon svg {
+  transform: rotate(45deg);
+}
+
+/* Resposta: altura animada com grid 0fr -> 1fr; fechada fica fora da navegacao. */
+.faqAnswer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s linear 0.45s;
+  visibility: hidden;
+}
+
+.faqAnswer[data-open="true"] {
+  grid-template-rows: 1fr;
+  transition-delay: 0s;
+  visibility: visible;
+}
+
+.faqAnswerInner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.faqAnswerInner p {
+  margin: 0;
+}
+
+.faqGrid {
+  align-items: start;
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+}
+
+.faqAside {
+  position: sticky;
+  top: 110px;
+}
+
+.faqItem {
+  border-top: 1px solid var(--t3-rule);
+  position: relative;
+}
+
+.faqItem:last-child {
+  border-bottom: 1px solid var(--t3-rule);
+}
+
+/* "Fibra" acesa na borda do item aberto. */
+.faqItem::before {
+  background: var(--t3-accent);
+  bottom: -1px;
+  content: "";
+  left: 0;
+  position: absolute;
+  top: -1px;
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  width: 3px;
+}
+
+.faqItem[data-open="true"]::before {
+  transform: scaleY(1);
+}
+
+.faqQuestion {
+  font-family: var(--t3-display);
+  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  font-weight: 600;
+  padding: 1.15rem 0 1.15rem 1.1rem;
+}
+
+.faqNumber {
+  color: var(--t3-ink-faint);
+  font-family: var(--t3-mono);
+  font-size: 0.78rem;
+}
+
+.faqQuestion[data-open="true"] .faqNumber {
+  color: var(--t3-accent);
+}
+
+.faqIcon {
+  border: 1px solid var(--t3-rule);
+  border-radius: 6px;
+  color: var(--t3-ink-soft);
+  height: 32px;
+  width: 32px;
+}
+
+.faqQuestion[data-open="true"] .faqIcon {
+  background: var(--t3-accent-soft);
+  border-color: var(--t3-accent);
+  color: var(--t3-accent);
+}
+
+.faqAnswerInner p {
+  color: var(--t3-ink-soft);
+  line-height: 1.7;
+  padding: 0 3rem 1.3rem 3.1rem;
+}
+
+@media (max-width: 900px) {
+  .faqGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .faqAside {
+    position: static;
+  }
+
+  .faqAnswerInner p {
+    padding-right: 0.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faqAnswer,
+  .faqIcon,
+  .faqIcon svg {
+    transition: none;
+  }
+}
+
+/* ------------------------------------------------------------------ paginas avulsas (/help, /contact...) */
+/* O conteudo das paginas usa Tailwind; aqui ele herda fundo, tipografia e cantos do tema. */
+.page {
+  min-height: 70vh;
+  padding-top: 96px;
+  position: relative;
+  z-index: 2;
+}
+
+.page :global(.bg-background) {
+  background-color: transparent;
+}
+
+.page h1,
+.page h2,
+.page h3,
+.page h4 {
+  font-family: var(--t3-display);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.page h1 {
+  font-size: clamp(2.1rem, 4.4vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.page h2 {
+  font-weight: 700;
+}
+
+.page :global(.rounded-3xl),
+.page :global(.rounded-2xl) {
+  border-radius: 6px;
+}
+
+.page :global(.rounded-xl),
+.page :global(.rounded-lg),
+.page :global(.rounded-md) {
+  border-radius: 4px;
+}
+
+.page h3,
+.page h4 {
+  text-transform: none;
+}
+
+/* Cartoes como "folhas" do esquema: borda fina e fundo do papel. */
+.page :global(.rounded-3xl.border),
+.page :global(.rounded-2xl.border) {
+  background-color: color-mix(in srgb, var(--t3-paper) 82%, transparent);
+  border: 1px solid var(--t3-rule);
+}
+
+/* ------------------------------------------------------------------ showcase / recursos avancados / planos */
+
+.showcaseList {
+  display: grid;
+  gap: clamp(3rem, 7vw, 6rem);
+}
+
+.showcaseRow {
+  align-items: center;
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+}
+
+.showcaseRow[data-side="left"] .showcaseMedia {
+  order: 2;
+}
+
+.showcaseMedia {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.showcaseMedia img,
+.showcaseMedia video {
+  aspect-ratio: var(--landing-media-ratio, 16 / 9);
+  display: block;
+  height: auto;
+  object-fit: var(--landing-media-fit, cover);
+  width: 100%;
+}
+
+.showcaseCopy {
+  display: grid;
+  gap: 0.6rem;
+  justify-items: start;
+}
+
+.showcaseCopy h3 {
+  font-size: clamp(1.4rem, 2.4vw, 2.1rem);
+  line-height: 1.12;
+  margin: 0;
+}
+
+.showcaseCopy p {
+  line-height: 1.65;
+  margin: 0;
+  max-width: 46ch;
+}
+
+.showcaseNumber {
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.showcaseLabel {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.featGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+}
+
+.featItem {
+  display: grid;
+  align-content: start;
+  gap: 0.6rem;
+  padding: 1.5rem;
+}
+
+.featItem h3 {
+  font-size: 1.1rem;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.featItem p {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.featIcon {
+  align-items: center;
+  display: inline-flex;
+  height: 44px;
+  justify-content: center;
+  width: 44px;
+}
+
+.featIcon svg {
+  height: 20px;
+  width: 20px;
+}
+
+.featStats {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  margin: clamp(2rem, 4vw, 3rem) 0 0;
+}
+
+.featStat {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.25rem 0 0;
+}
+
+.featStatValue {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.featStatLabel {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.priceWrap {
+  display: grid;
+  justify-items: center;
+}
+
+.priceCard {
+  display: grid;
+  gap: 0.8rem;
+  justify-items: start;
+  max-width: 640px;
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+  width: 100%;
+}
+
+.priceName {
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.priceDesc {
+  line-height: 1.6;
+  margin: 0;
+}
+
+.priceRow {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.4rem 0 0;
+}
+
+.priceValue {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.pricePeriod {
+  font-size: 1rem;
+}
+
+.priceNote {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.priceCta {
+  justify-self: stretch;
+  margin: 0.4rem 0;
+  text-align: center;
+}
+
+.priceFeatures {
+  display: grid;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  width: 100%;
+}
+
+.priceFeature {
+  align-items: flex-start;
+  display: flex;
+  font-size: 0.94rem;
+  gap: 0.65rem;
+  line-height: 1.5;
+}
+
+.priceCheck {
+  align-items: center;
+  border-radius: 999px;
+  display: inline-flex;
+  flex: none;
+  height: 22px;
+  justify-content: center;
+  margin-top: 1px;
+  width: 22px;
+}
+
+.priceFooter {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 1.75rem auto 0;
+  max-width: 60ch;
+  text-align: center;
+}
+
+.priceFooterLink {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .showcaseRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .showcaseRow[data-side="left"] .showcaseMedia {
+    order: 0;
+  }
+}
+
+/* theme3: folhas tecnicas, bordas finas, numeros em monoespacada. */
+.showcaseMedia {
+  background: var(--t3-paper);
+  border: 1px solid var(--t3-rule);
+  border-radius: 6px;
+  padding: 6px;
+}
+
+.showcaseMedia img,
+.showcaseMedia video {
+  border-radius: 3px;
+}
+
+.showcaseNumber,
+.showcaseLabel {
+  color: var(--t3-accent);
+  font-family: var(--t3-mono);
+}
+
+.showcaseCopy h3,
+.featItem h3,
+.priceName {
+  font-family: var(--t3-display);
+}
+
+.showcaseCopy p,
+.featItem p,
+.priceDesc,
+.featStatLabel,
+.pricePeriod,
+.priceNote,
+.priceFooter {
+  color: var(--t3-ink-soft);
+}
+
+.featGrid {
+  border-left: 1px solid var(--t3-rule);
+  border-top: 1px solid var(--t3-rule);
+  gap: 0;
+}
+
+.featItem {
+  background: color-mix(in srgb, var(--t3-paper) 85%, transparent);
+  border-bottom: 1px solid var(--t3-rule);
+  border-right: 1px solid var(--t3-rule);
+}
+
+.featIcon {
+  border: 1px solid var(--t3-rule);
+  border-radius: 6px;
+  color: var(--t3-accent);
+}
+
+.featStat {
+  border-top: 1px dashed var(--t3-rule);
+}
+
+.featStatValue {
+  color: var(--t3-accent);
+  font-family: var(--t3-display);
+  text-transform: uppercase;
+}
+
+.priceCard {
+  background: color-mix(in srgb, var(--t3-paper) 92%, transparent);
+  border: 1px solid var(--t3-rule);
+  border-radius: 8px;
+  border-top: 3px solid var(--t3-accent);
+}
+
+.priceBadge {
+  color: var(--t3-accent);
+  font-family: var(--t3-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.priceValue {
+  font-family: var(--t3-display);
+}
+
+.priceCheck {
+  background: var(--t3-accent-soft);
+  color: var(--t3-accent);
+}
+
+.priceFooterLink {
+  color: var(--t3-accent);
+}
+
+/* Imagem lateral com passos: a moldura acompanha a largura da imagem (que segue a
+   proporcao dela), em vez de sobrar espaco dos lados com imagens altas. */
+.heroSide:has([data-hero-side-image]) {
+  justify-self: center;
+  margin-inline: auto;
+  max-width: 100%;
+  width: fit-content;
+}

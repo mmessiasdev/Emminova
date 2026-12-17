@@ -1,0 +1,24 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "emminova.com" }],
+      "destination": "https://www.emminova.com/:path*",
+      "permanent": true
+    },
+    { "source": "/contato", "destination": "/contact", "permanent": true },
+    { "source": "/contato/demo", "destination": "/contact", "permanent": true },
+    { "source": "/contact/demo", "destination": "/contact", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/" }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}

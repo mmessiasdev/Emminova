@@ -1,0 +1,18 @@
+[data-landing-motion="disabled"],
+[data-landing-motion="disabled"] *,
+[data-landing-motion="disabled"] *::before,
+[data-landing-motion="disabled"] *::after {
+  animation: none !important;
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+  transition-duration: 0s !important;
+  transition-delay: 0s !important;
+  scroll-behavior: auto !important;
+}
+
+/* O contrato tipografico da landing usa a mesma familia em todos os temas. */
+[data-landing-theme],
+[data-landing-theme] * {
+  font-family: inherit;
+}
+

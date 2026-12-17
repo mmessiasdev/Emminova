@@ -1,0 +1,5 @@
+.primary { color: hsl(var(--primary)); }
+.accent { color: hsl(var(--accent)); }
+.muted { color: hsl(var(--muted)); }
+.success { color: hsl(var(--success)); }
+.warning { color: hsl(var(--warning)); }

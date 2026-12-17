@@ -1,0 +1,34 @@
+{
+  "title": "Sobre a {brandingName}",
+  "subtitle": "Software house brasileira",
+  "description": "A {brandingName} é uma software house fundada em 2024 por M. Messias. Criamos e mantemos produtos próprios, como EmmiPlay, Emmiplace, Emmilitics, Benefeer e EmmiMap, e desenvolvemos software sob demanda para empresas que precisam de algo feito para a sua rotina.",
+  "image": "/images/site/hero.webp",
+  "socialLinks": [
+    {
+      "icon": "Linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mmessiasdev/"
+    },
+    {
+      "icon": "Instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/mmessiasdev/"
+    },
+    {
+      "icon": "MessageCircle",
+      "label": "WhatsApp",
+      "url": "https://wa.me/557791057040"
+    },
+    {
+      "icon": "Mail",
+      "label": "Email",
+      "url": "mailto:emminovacorporate@gmail.com"
+    },
+    {
+      "icon": "Globe",
+      "label": "Site",
+      "url": "https://emminova.com"
+    }
+  ],
+  "imageAlt": "M. Messias, fundador da Emminova"
+}

@@ -1,0 +1,28 @@
+{
+  "label": "COMO FUNCIONA",
+  "title": "Da ideia ao software",
+  "highlight": "em 4 etapas.",
+  "description": "O caminho de um projeto sob demanda na Emminova.",
+  "steps": [
+    {
+      "icon": "Search",
+      "title": "1ª etapa: levantamento",
+      "description": "Entendemos o problema e definimos o escopo com quem vive a operação."
+    },
+    {
+      "icon": "LayoutGrid",
+      "title": "2ª etapa: planejamento",
+      "description": "Organizamos prioridades, integrações e entregas."
+    },
+    {
+      "icon": "Code",
+      "title": "3ª etapa: desenvolvimento",
+      "description": "Construímos e testamos o software em entregas curtas."
+    },
+    {
+      "icon": "TrendingUp",
+      "title": "4ª etapa: lançamento e suporte",
+      "description": "Colocamos no ar, acompanhamos o uso e seguimos evoluindo."
+    }
+  ]
+}

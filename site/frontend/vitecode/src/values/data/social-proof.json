@@ -1,0 +1,14 @@
+{
+  "title": "Empresas que usam software da {brandingName}",
+  "companies": [
+    {
+      "name": "Grupo Connect",
+      "logo": "https://grupoconnectba.com.br/wp-content/uploads/2024/10/logo-grupo-connect.svg",
+      "width": "h-6"
+    },
+    {
+      "name": "FS Assessoria Jurídica",
+      "width": "h-8"
+    }
+  ]
+}

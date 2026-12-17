@@ -1,0 +1,22 @@
+{
+  "title": "O que desenvolvemos",
+  "description": "Do produto pronto ao sistema criado do zero.",
+  "items": [
+    {
+      "icon": "Monitor",
+      "title": "Sistemas web",
+      "description": "Painéis, portais e plataformas acessados pelo navegador."
+    },
+    {
+      "icon": "GraduationCap",
+      "title": "Aplicativos",
+      "description": "Apps para Android e iOS."
+    },
+    {
+      "icon": "Building2",
+      "title": "Integrações",
+      "description": "Conexão com ERP e outros sistemas da empresa."
+    }
+  ],
+  "stats": []
+}

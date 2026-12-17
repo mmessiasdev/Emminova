@@ -1,0 +1,79 @@
+{
+  "header": {
+    "title": "Central de Ajuda",
+    "description": "Encontre o produto certo, acesse a documentação ou peça um software sob demanda à Emminova."
+  },
+  "guides": [
+    {
+      "title": "Usar um produto pronto",
+      "description": "Para começar com um sistema que já existe.",
+      "icon": "PlayCircle",
+      "steps": [
+        "Abra a página Produtos e escolha o que atende à sua empresa.",
+        "Acesse o site do produto para criar a conta ou falar com a equipe.",
+        "Consulte a documentação do produto em docs.emminova.com."
+      ]
+    },
+    {
+      "title": "Pedir um software sob demanda",
+      "description": "Para processos que pedem um sistema próprio.",
+      "icon": "MonitorPlay",
+      "steps": [
+        "Conte o problema pelo WhatsApp ou pelo formulário de contato.",
+        "Participe da conversa de levantamento para definirmos o escopo.",
+        "Receba a proposta com as entregas previstas."
+      ]
+    },
+    {
+      "title": "Falar com o suporte",
+      "description": "Para quem já usa um produto ou projeto da Emminova.",
+      "icon": "MessageSquare",
+      "steps": [
+        "Informe o nome do produto e da sua empresa.",
+        "Descreva o que aconteceu e, se puder, envie uma captura de tela.",
+        "Acompanhe a resposta pelo mesmo canal."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Dúvidas comuns",
+    "items": [
+      {
+        "title": "Onde faço login no meu produto?",
+        "icon": "Info",
+        "solution": "Cada produto tem endereço próprio, como emmiplay.emminova.com ou emmimap.emminova.com. Os links estão na página de cada produto."
+      },
+      {
+        "title": "Onde está a documentação?",
+        "icon": "Info",
+        "solution": "Em docs.emminova.com. A página de cada produto tem o link direto para a documentação dele."
+      },
+      {
+        "title": "Um produto pronto pode ser adaptado?",
+        "icon": "Check",
+        "solution": "Sim. Avaliamos novos módulos, integrações e ajustes sob demanda a partir do produto existente."
+      },
+      {
+        "title": "Vocês dão suporte depois do lançamento?",
+        "icon": "ShieldCheck",
+        "solution": "Sim. Acompanhamos os primeiros usos e seguimos com suporte e evolução do sistema."
+      }
+    ]
+  },
+  "support": {
+    "title": "Ainda precisa de ajuda?",
+    "description": "Fale com a equipe da Emminova pelo formulário ou pelo WhatsApp.",
+    "buttons": [
+      {
+        "label": "Enviar mensagem",
+        "type": "navigate",
+        "path": "/contact"
+      },
+      {
+        "label": "WhatsApp",
+        "type": "whatsapp",
+        "icon": "MessageSquare"
+      }
+    ]
+  }
+}

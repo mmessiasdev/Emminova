@@ -1,0 +1,17 @@
+{
+  "title": "Software sob demanda para empresas",
+  "description": "Desenvolvemos o sistema que sua empresa precisa e não encontra pronto. Você participa da definição do escopo, valida as entregas e conta com suporte depois do lançamento.",
+  "image": "/images/site/desenvolvimento.webp",
+  "imageAlt": "Desenvolvedor da software house escrevendo código em vários monitores",
+  "servicesTitle": "O que desenvolvemos",
+  "services": [
+    { "title": "Sistemas web", "description": "Painéis, portais e plataformas para organizar a operação e atender clientes." },
+    { "title": "Aplicativos Android e iOS", "description": "Apps para a equipe de campo, para clientes ou para parceiros." },
+    { "title": "Integrações", "description": "Conexão entre o ERP e os outros sistemas que a empresa já usa." },
+    { "title": "Automações com IA", "description": "Fluxos que assumem tarefas repetitivas e reduzem erros manuais." }
+  ],
+  "startTitle": "Não precisa começar do zero",
+  "startDescription": "Se um dos nossos produtos já resolve parte do problema, partimos dele e desenvolvemos só o que falta. Isso vale para novos módulos, integrações e adaptação à sua marca.",
+  "ctaTitle": "Conte o que sua empresa precisa",
+  "ctaDescription": "Depois da primeira conversa, definimos o escopo e enviamos a proposta."
+}

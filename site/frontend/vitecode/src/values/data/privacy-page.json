@@ -1,0 +1,57 @@
+{
+  "brand": "Emminova",
+  "title": "Política de Privacidade",
+  "lastUpdated": "17 de dezembro de 2026",
+  "contactEmail": "emminovacorporate@gmail.com",
+  "sections": [
+    {
+      "title": "1. Quem somos",
+      "paragraphs": [
+        "A Emminova é uma software house que oferece produtos próprios e desenvolve software sob demanda. Esta política trata dos dados pessoais coletados no site emminova.com. Cada produto da Emminova, como EmmiPlay ou EmmiMap, tem site próprio e pode ter política específica."
+      ]
+    },
+    {
+      "title": "2. Dados que coletamos",
+      "paragraphs": [
+        "No formulário de contato, coletamos nome, e-mail, empresa, telefone e a mensagem enviada. Quando você nos chama pelo WhatsApp ou por e-mail, recebemos os dados que você informar na conversa.",
+        "O navegador guarda localmente a sua preferência de tema, claro ou escuro."
+      ]
+    },
+    {
+      "title": "3. Como usamos os dados",
+      "paragraphs": [
+        "Usamos os dados para responder ao seu contato, entender a necessidade da sua empresa, preparar propostas e prestar suporte."
+      ]
+    },
+    {
+      "title": "4. Compartilhamento",
+      "paragraphs": [
+        "Não vendemos dados pessoais. Os dados podem passar por fornecedores necessários ao funcionamento do site e do atendimento, como hospedagem, e-mail, fontes do Google e WhatsApp, ou ser compartilhados quando a lei exigir."
+      ]
+    },
+    {
+      "title": "5. Segurança e retenção",
+      "paragraphs": [
+        "Adotamos medidas para proteger os dados contra acesso não autorizado e os mantemos pelo tempo necessário ao atendimento ou ao cumprimento de obrigações legais."
+      ]
+    },
+    {
+      "title": "6. Seus direitos",
+      "paragraphs": [
+        "Nos termos da Lei Geral de Proteção de Dados (LGPD), você pode pedir confirmação de tratamento, acesso, correção, portabilidade quando aplicável e eliminação dos seus dados. Envie o pedido para {contactEmail}."
+      ]
+    },
+    {
+      "title": "7. Alterações",
+      "paragraphs": [
+        "Podemos atualizar esta política. A versão vigente fica nesta página, com a data da última atualização."
+      ]
+    },
+    {
+      "title": "8. Contato",
+      "paragraphs": [
+        "Dúvidas sobre privacidade: {contactEmail}."
+      ]
+    }
+  ]
+}

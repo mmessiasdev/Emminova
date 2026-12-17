@@ -1,0 +1,23 @@
+{
+  "eyebrow": "Como trabalhamos",
+  "title": "Software com controle e continuidade",
+  "description": "Os mesmos cuidados valem para os produtos prontos e para os projetos sob demanda.",
+  "items": [
+    {
+      "icon": "ShieldCheck",
+      "title": "Acesso por permissão",
+      "description": "Cada usuário vê e altera apenas o que o perfil dele permite."
+    },
+    {
+      "icon": "Database",
+      "title": "Dados separados por empresa",
+      "description": "As informações de cada cliente ficam isoladas."
+    },
+    {
+      "icon": "Layers3",
+      "title": "Evolução por módulos",
+      "description": "O sistema cresce com novas funções, sem recomeçar do zero."
+    }
+  ],
+  "links": []
+}

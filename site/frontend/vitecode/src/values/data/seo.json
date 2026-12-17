@@ -1,0 +1,276 @@
+{
+  "siteName": "Emminova",
+  "siteUrl": "https://www.emminova.com",
+  "homePath": "/",
+  "language": "pt-BR",
+  "locale": "pt_BR",
+  "themeColor": "#7DA8FF",
+  "defaultImage": "/images/og/emminova.jpg",
+  "defaultImageAlt": "Emminova, software house com produtos próprios e software sob demanda",
+  "organization": {
+    "name": "Emminova",
+    "logo": "/logo.png",
+    "email": "emminovacorporate@gmail.com",
+    "telephone": "+55 77 9105-7040",
+    "sameAs": [
+      "https://docs.emminova.com",
+      "https://emmiplay.emminova.com",
+      "https://emmiplace.emminova.com",
+      "https://emmilitics.emminova.com",
+      "https://benefeer.emminova.com",
+      "https://emmimap.emminova.com",
+      "https://emmichat.emminova.com",
+      "https://emmidoctor.emminova.com",
+      "https://emmidocs.emminova.com"
+    ]
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Emminova | Software house: produtos e software sob demanda",
+      "description": "A Emminova é uma software house com produtos prontos, como EmmiPlay, Emmiplace, Emmilitics, Benefeer e EmmiMap, e software sob demanda para empresas.",
+      "keywords": [
+        "software house",
+        "software sob demanda",
+        "desenvolvimento de software",
+        "software para empresas",
+        "sistema sob medida",
+        "Emminova"
+      ],
+      "priority": 1,
+      "changefreq": "weekly",
+      "structuredData": [
+        "organization",
+        "website"
+      ]
+    },
+    {
+      "path": "/produtos",
+      "title": "Produtos da Emminova: sistemas prontos para empresas",
+      "description": "Conheça os produtos da Emminova: EmmiPlay, Emmiplace, Emmilitics, Benefeer, EmmiMap, EmmiChat, Emmidoctor e Emmidocs. Software pronto para sua empresa.",
+      "keywords": [
+        "produtos Emminova",
+        "software pronto para empresas",
+        "sistemas para empresas"
+      ],
+      "priority": 0.9,
+      "changefreq": "weekly",
+      "structuredData": [
+        "organization"
+      ]
+    },
+    {
+      "path": "/produtos/emmiplay",
+      "title": "EmmiPlay: digital signage para TVs | Emminova",
+      "description": "Conheça o EmmiPlay, plataforma de digital signage da Emminova: gerencie vídeos, playlists, templates e dashboards do Power BI em TVs e telas corporativas.",
+      "keywords": [
+        "EmmiPlay",
+        "digital signage",
+        "TV corporativa",
+        "gestão de telas"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/emmiplay.jpg"
+    },
+    {
+      "path": "/produtos/emmiplace",
+      "title": "Emmiplace: crie sua loja online | Emminova",
+      "description": "Conheça a Emmiplace, plataforma de e-commerce da Emminova: loja online com a sua marca, controle de estoque, frete pelo Melhor Envio e pagamentos integrados.",
+      "keywords": [
+        "Emmiplace",
+        "criar loja online",
+        "plataforma de e-commerce",
+        "loja virtual com estoque"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/emmiplace.jpg"
+    },
+    {
+      "path": "/produtos/emmilitics",
+      "title": "Emmilitics: gestão operacional white-label | Emminova",
+      "description": "Conheça o Emmilitics, app white-label da Emminova para segurança do trabalho, frota, alojamentos, ativos, treinamentos e vendas externas, com BI integrado.",
+      "keywords": [
+        "Emmilitics",
+        "gestão operacional",
+        "app white-label",
+        "checklist de segurança do trabalho",
+        "gestão de frota"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/emmilitics.jpg"
+    },
+    {
+      "path": "/produtos/benefeer",
+      "title": "Benefeer: clube de benefícios e cashback | Emminova",
+      "description": "Conheça o Benefeer, app da Emminova para criar o clube de benefícios da sua empresa: cashback, descontos em lojas parceiras, cursos e vagas de emprego.",
+      "keywords": [
+        "Benefeer",
+        "clube de benefícios",
+        "cashback",
+        "SVA",
+        "fidelização de clientes"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/benefeer.jpg"
+    },
+    {
+      "path": "/produtos/emmimap",
+      "title": "EmmiMap: georreferenciamento de redes | Emminova",
+      "description": "Conheça o EmmiMap, plataforma da Emminova para mapear redes de fibra óptica, energia e água e documentar cidades, com ocorrências por QR Code.",
+      "keywords": [
+        "EmmiMap",
+        "georreferenciamento",
+        "mapeamento de rede de fibra óptica",
+        "documentação de rede"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/emmimap.jpg"
+    },
+    {
+      "path": "/produtos/emmichat",
+      "title": "EmmiChat: atendimento com IA no WhatsApp | Emminova",
+      "description": "Conheça o EmmiChat, sistema da Emminova para automatizar o atendimento no WhatsApp com IA, agendamentos automáticos, vendas e controle de estoque.",
+      "keywords": [
+        "EmmiChat",
+        "automação de WhatsApp",
+        "atendimento com IA",
+        "agendamento automático"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/emmichat.jpg"
+    },
+    {
+      "path": "/produtos/emmidoctor",
+      "title": "Emmidoctor: acompanhamento clínico digital | Emminova",
+      "description": "Conheça o Emmidoctor, plataforma da Emminova que conecta clínicas, profissionais, pacientes e famílias com histórico clínico, exames, agenda e indicadores.",
+      "keywords": [
+        "Emmidoctor",
+        "sistema para clínicas",
+        "acompanhamento clínico",
+        "histórico clínico digital"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/emmidoctor.jpg"
+    },
+    {
+      "path": "/produtos/emmidocs",
+      "title": "Emmidocs: documentação para empresas | Emminova",
+      "description": "Conheça o Emmidocs, plataforma da Emminova para criar, organizar e compartilhar a documentação da empresa, com editor simples, Markdown e exportação em PDF.",
+      "keywords": [
+        "Emmidocs",
+        "base de conhecimento",
+        "documentação de processos",
+        "software de documentação"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/emmidocs.jpg"
+    },
+    {
+      "path": "/software-sob-demanda",
+      "title": "Software sob demanda para empresas | Emminova",
+      "description": "A Emminova desenvolve software sob demanda para empresas: sistemas web, aplicativos Android e iOS, integrações com ERP e automações com IA. Peça uma proposta.",
+      "keywords": [
+        "software sob demanda",
+        "desenvolvimento de software sob medida",
+        "desenvolvimento de aplicativos",
+        "fábrica de software",
+        "integração com ERP"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ]
+    },
+    {
+      "path": "/contact",
+      "title": "Contato | Emminova",
+      "description": "Fale com a Emminova sobre um dos nossos produtos ou peça uma proposta de software sob demanda para a sua empresa, pelo formulário ou pelo WhatsApp.",
+      "keywords": [
+        "contato Emminova",
+        "proposta de software"
+      ],
+      "priority": 0.6,
+      "changefreq": "yearly",
+      "structuredData": [
+        "organization"
+      ]
+    },
+    {
+      "path": "/help",
+      "title": "Central de Ajuda | Emminova",
+      "description": "Saiba como escolher um produto da Emminova, acessar a documentação, falar com o suporte ou pedir um software sob demanda.",
+      "keywords": [
+        "ajuda Emminova",
+        "suporte Emminova"
+      ],
+      "priority": 0.5,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ]
+    },
+    {
+      "path": "/privacy",
+      "title": "Política de Privacidade | Emminova",
+      "description": "Saiba quais dados pessoais o site da Emminova coleta, como são usados e como exercer seus direitos previstos na LGPD.",
+      "keywords": [],
+      "priority": 0.2,
+      "changefreq": "yearly",
+      "structuredData": [
+        "organization"
+      ]
+    },
+    {
+      "path": "/terms",
+      "title": "Termos de Uso | Emminova",
+      "description": "Leia as condições de uso do site da Emminova, dos links para os nossos produtos e das informações sobre software sob demanda.",
+      "keywords": [],
+      "priority": 0.2,
+      "changefreq": "yearly",
+      "structuredData": [
+        "organization"
+      ]
+    }
+  ],
+  "disallow": [
+    "/login",
+    "/signup",
+    "/register",
+    "/forgot-password",
+    "/dashboard",
+    "/app"
+  ]
+}

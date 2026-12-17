@@ -1,0 +1,51 @@
+{
+  "title": "Por que escolher <br /> a Emminova",
+  "description": "Produtos próprios no ar e uma equipe que desenvolve sob demanda, na mesma empresa.",
+  "items": [
+    {
+      "id": "01",
+      "icon": "Crown",
+      "title": "Produtos próprios, já no ar",
+      "description": "São oito sistemas prontos, para TV corporativa, loja online, gestão operacional, clube de benefícios, mapas, atendimento, saúde e documentação.",
+      "image": "/images/site/produtos-emminova.webp",
+      "imageAlt": "Telas de produtos da Emminova: EmmiPlay, EmmiMap, Emmilitics e Benefeer",
+      "wide": true
+    },
+    {
+      "id": "02",
+      "icon": "Gift",
+      "title": "Software sob demanda",
+      "description": "Sistemas web, aplicativos e integrações desenvolvidos para a rotina da sua empresa.",
+      "image": "/images/site/codigo.webp",
+      "imageAlt": "Programador desenvolvendo software sob demanda",
+      "wide": false
+    },
+    {
+      "id": "03",
+      "icon": "MapPinned",
+      "title": "IA e automação",
+      "description": "Usamos inteligência artificial para automatizar tarefas repetitivas e apoiar a análise de dados.",
+      "image": "/images/site/inteligencia-artificial.webp",
+      "imageAlt": "Mão robótica e mão humana digitando no mesmo teclado",
+      "wide": false
+    },
+    {
+      "id": "04",
+      "icon": "Users",
+      "title": "Suporte com gente de verdade",
+      "description": "Você fala com a equipe que conhece o produto, da implantação ao dia a dia.",
+      "image": "/images/site/atendimento.webp",
+      "imageAlt": "Atendentes de suporte em frente aos computadores",
+      "wide": false
+    },
+    {
+      "id": "05",
+      "icon": "Handshake",
+      "title": "Você acompanha cada entrega",
+      "description": "O projeto avança em etapas visíveis, com validação da sua equipe ao longo do caminho.",
+      "image": "/images/site/acompanhamento.webp",
+      "imageAlt": "Empresário acompanhando o projeto em um tablet",
+      "wide": false
+    }
+  ]
+}

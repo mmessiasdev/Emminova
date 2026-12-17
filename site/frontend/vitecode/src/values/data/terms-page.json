@@ -1,0 +1,56 @@
+{
+  "brand": "Emminova",
+  "title": "Termos de Uso",
+  "lastUpdated": "17 de dezembro de 2026",
+  "contactEmail": "emminovacorporate@gmail.com",
+  "sections": [
+    {
+      "title": "1. Sobre estes termos",
+      "paragraphs": [
+        "Estes termos tratam do uso do site emminova.com, que apresenta a Emminova, seus produtos e o serviço de desenvolvimento de software sob demanda."
+      ]
+    },
+    {
+      "title": "2. Produtos da Emminova",
+      "paragraphs": [
+        "Cada produto tem site, planos e condições próprios. Ao contratar ou usar um produto, valem os termos apresentados por ele."
+      ]
+    },
+    {
+      "title": "3. Projetos sob demanda",
+      "paragraphs": [
+        "Escopo, prazos, valores, suporte e propriedade do software são definidos na proposta e no contrato de cada projeto. As informações deste site não substituem esses documentos."
+      ]
+    },
+    {
+      "title": "4. Uso do site",
+      "paragraphs": [
+        "Use o site de forma lícita e informe dados verdadeiros nos formulários. Não é permitido tentar acessar áreas restritas, prejudicar o funcionamento do site ou enviar conteúdo ilegal."
+      ]
+    },
+    {
+      "title": "5. Propriedade intelectual",
+      "paragraphs": [
+        "Marcas, logotipos, textos e imagens da Emminova e dos seus produtos não podem ser usados sem autorização."
+      ]
+    },
+    {
+      "title": "6. Links externos",
+      "paragraphs": [
+        "O site tem links para produtos, documentação e serviços de terceiros, como o WhatsApp. Cada serviço segue as próprias regras."
+      ]
+    },
+    {
+      "title": "7. Alterações",
+      "paragraphs": [
+        "Podemos atualizar o site e estes termos. A versão vigente fica nesta página."
+      ]
+    },
+    {
+      "title": "8. Contato",
+      "paragraphs": [
+        "Dúvidas sobre estes termos: {contactEmail}."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Software pronto para usar <br /><span class=\"text-primary\">ou feito sob demanda.</span>",
+  "description": "A {brandingName} é uma software house. Temos produtos próprios para sua empresa começar agora e desenvolvemos sistemas, aplicativos e integrações para o que ainda não existe.",
+  "cta_primary": {
+    "text": "Conheça os produtos",
+    "link": "#produtos"
+  },
+  "cta_secondary": {
+    "text": "Quero um software sob demanda",
+    "link": "/contact"
+  },
+  "video_url": "/images/site/hero.webp",
+  "media_alt": "Equipe de desenvolvimento de software trabalhando em frente aos monitores",
+  "bg_images": [
+    "/images/produtos/emmiplay.webp",
+    "/images/produtos/emmiplace.webp",
+    "/images/produtos/emmilitics.webp",
+    "/images/produtos/benefeer.webp",
+    "/images/produtos/emmimap.webp",
+    "/images/produtos/emmichat.webp",
+    "/images/produtos/emmidoctor.webp",
+    "/images/produtos/emmidocs.webp"
+  ],
+  "text_align": "left"
+}
