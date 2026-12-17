@@ -3,9 +3,15 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [{ "type": "host", "value": "emminova.com" }],
-      "destination": "https://www.emminova.com/:path*",
+      "destination": "https://www.emminova.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!assets/).+)",
+      "has": [{ "type": "host", "value": "emminova.com" }],
+      "destination": "https://www.emminova.com/:path",
       "permanent": true
     },
     { "source": "/contato", "destination": "/contact", "permanent": true },
