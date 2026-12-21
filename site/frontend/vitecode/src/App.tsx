@@ -5,6 +5,8 @@ import { Toaster } from '@landing/view/components/ui/toaster';
 import { ThemeProvider } from 'next-themes';
 import { branding } from '@/values/config/branding';
 import { LandingLinkNavigation } from './LandingLinkNavigation';
+import { LandingSegmentGuard } from './LandingSegmentGuard';
+import { legacyRoutes } from './legacyRoutes';
 
 // Landing Pages
 import Index from '@landing/view/pages/Index';
@@ -14,7 +16,6 @@ import TermsPage from '@landing/view/pages/TermsPage';
 
 // Páginas próprias do site
 import ContactPage from './pages/ContactPage';
-import OnDemandPage from './pages/OnDemandPage';
 import ProductPage from './pages/ProductPage';
 import ProductsPage from './pages/ProductsPage';
 import { PageSeo } from './seo/PageSeo';
@@ -28,6 +29,12 @@ function ScrollToTop() {
     window.scrollTo(0, 0);
   }, [pathname]);
   return null;
+}
+
+/** Troca o começo do endereço e mantém o resto (slug do produto, busca e âncora). */
+function LegacyRedirect({ from, to }: { from: string; to: string }) {
+  const { pathname, search, hash } = useLocation();
+  return <Navigate to={`${to}${pathname.slice(from.length)}${search}${hash}`} replace />;
 }
 
 const hexToHslToken = (hex: string): string => {
@@ -120,6 +127,7 @@ function App() {
           <BrandingCssVariables />
 
           <ScrollToTop />
+          <LandingSegmentGuard>
           <PageSeo />
           <LandingLinkNavigation>
           <Routes>
@@ -132,9 +140,16 @@ function App() {
             <Route path="/help" element={<PublicHelpCenter />} />
             <Route path="/privacy" element={<PrivacyPage />} />
             <Route path="/terms" element={<TermsPage />} />
-            <Route path="/produtos" element={<ProductsPage />} />
-            <Route path="/produtos/:slug" element={<ProductPage />} />
-            <Route path="/software-sob-demanda" element={<OnDemandPage />} />
+            <Route path="/products" element={<ProductsPage />} />
+            <Route path="/products/:slug" element={<ProductPage />} />
+            {/* Landings de cada serviço: mesma página, com os JSON do segmento */}
+            {Object.values(branding.url_landing_types).map(({ route }) => (
+              <Route key={route} path={route} element={<Index />} />
+            ))}
+            {/* Endereços antigos, em português (o :slug só existe em /produtos) */}
+            {Object.entries(legacyRoutes).map(([from, to]) => (
+              <Route key={from} path={`${from}/*`} element={<LegacyRedirect from={from} to={to} />} />
+            ))}
             {/* <Route path="/docs/:id" element={<PublicProjectPage />} /> */}
 
           
@@ -145,6 +160,7 @@ function App() {
             <Route path="*" element={<Index />} />
           </Routes>
           </LandingLinkNavigation>
+          </LandingSegmentGuard>
           <Toaster />
         </BrowserRouter>
         {/* </AuthProvider> */}

@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Perguntas frequentes",
+  "title": "Dúvidas sobre software sob medida",
+  "description": "Como escolher, quanto custa e por onde começar.",
+  "items": [
+    {
+      "question": "É melhor uma solução pronta ou um software sob medida?",
+      "answer": "Se uma solução pronta atende à sua rotina, ela começa a funcionar mais rápido. Quando o processo da empresa é específico, o software sob medida evita adaptações. Também podemos partir de um produto nosso e desenvolver só o que falta."
+    },
+    {
+      "question": "Dá para integrar com o ERP que já uso?",
+      "answer": "Avaliamos a integração com o ERP e com outros sistemas da empresa durante a definição do escopo."
+    },
+    {
+      "question": "O sistema pode ter a marca da minha empresa?",
+      "answer": "Pode. Produtos como Emmilitics, Emmidocs, Emmiplace e Benefeer aceitam a identidade da empresa, e os projetos sob medida são criados com a sua marca."
+    },
+    {
+      "question": "Quanto custa um software sob medida?",
+      "answer": "Depende do escopo: telas, regras, integrações e prazo. Depois da primeira conversa, enviamos uma proposta com o que será entregue."
+    },
+    {
+      "question": "Como acompanho o desenvolvimento?",
+      "answer": "O projeto avança em entregas curtas. Reuniões semanais mostram o andamento e abrem espaço para ajustes."
+    }
+  ],
+  "cta": {
+    "text": "Falar com a equipe",
+    "link": "/contact"
+  }
+}

@@ -29,7 +29,7 @@ export function footerProductsPlugin(): Plugin {
       for (const column of footer.columns) {
         if (column.source !== 'products') continue;
         column.links = items.map(({ name, slug, link }) => slug
-          ? { label: name, type: 'navigate', target: `/produtos/${slug}` }
+          ? { label: name, type: 'navigate', target: `/products/${slug}` }
           : { label: name, type: 'href', target: link, blank: true });
       }
       return { code: JSON.stringify(footer), map: null };

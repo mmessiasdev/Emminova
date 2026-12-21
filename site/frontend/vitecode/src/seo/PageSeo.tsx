@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { jsonLd } from '@landing/seo/seoCore';
-import { seoConfig, siteUrl, syncSeo } from '@landing/seo/seoRuntime';
+import { findSeoPage, jsonLd } from '@landing/seo/seoCore';
+import { applySeo, seoConfig, siteUrl } from '@landing/seo/seoRuntime';
 import { siteContent } from './siteContent';
 import { siteStructuredData } from './siteSeo';
 
@@ -11,8 +11,9 @@ export function PageSeo() {
 
   useEffect(() => {
     // Rotas desconhecidas mostram a página inicial, então usam o SEO dela.
-    const path = syncSeo(pathname) ? pathname : '/';
-    if (path !== pathname) syncSeo(path);
+    // (O syncSeo da landing leria o SEO de "/" nas rotas de serviço; aqui cada rota tem o seu.)
+    const path = findSeoPage(seoConfig, pathname) ? pathname : '/';
+    applySeo(findSeoPage(seoConfig, path)!);
 
     siteStructuredData(path, seoConfig, siteUrl, siteContent).forEach((item) => {
       const script = document.createElement('script');

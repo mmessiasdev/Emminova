@@ -1,6 +1,6 @@
 {
   "title": "Por que escolher <br /> a Emminova",
-  "description": "Produtos próprios no ar e uma equipe que desenvolve sob demanda, na mesma empresa.",
+  "description": "Desenvolvimento, soluções próprias e consultoria na mesma empresa.",
   "items": [
     {
       "id": "01",
@@ -14,10 +14,10 @@
     {
       "id": "02",
       "icon": "Gift",
-      "title": "Software sob demanda",
+      "title": "Software sob medida",
       "description": "Sistemas web, aplicativos e integrações desenvolvidos para a rotina da sua empresa.",
       "image": "/images/site/codigo.webp",
-      "imageAlt": "Programador desenvolvendo software sob demanda",
+      "imageAlt": "Programador desenvolvendo software sob medida",
       "wide": false
     },
     {
@@ -42,7 +42,7 @@
       "id": "05",
       "icon": "Handshake",
       "title": "Você acompanha cada entrega",
-      "description": "O projeto avança em etapas visíveis, com validação da sua equipe ao longo do caminho.",
+      "description": "Projetos e consultorias avançam em etapas visíveis, com validação da sua equipe ao longo do caminho.",
       "image": "/images/site/acompanhamento.webp",
       "imageAlt": "Empresário acompanhando o projeto em um tablet",
       "wide": false

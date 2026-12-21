@@ -6,17 +6,42 @@
       "links": []
     },
     {
+      "title": "Serviços",
+      "links": [
+        {
+          "label": "Conheça nossos softwares ou crie um sob medida",
+          "type": "navigate",
+          "target": "/custom-software"
+        },
+        {
+          "label": "Consultoria de ERP TOTVS Protheus",
+          "type": "navigate",
+          "target": "/erp-consulting"
+        },
+        {
+          "label": "Consultoria em Cibersegurança",
+          "type": "navigate",
+          "target": "/cybersecurity-consulting"
+        },
+        {
+          "label": "Consultoria de TI e automações",
+          "type": "navigate",
+          "target": "/it-consulting"
+        }
+      ]
+    },
+    {
       "title": "Emminova",
       "links": [
         {
           "label": "Todos os produtos",
           "type": "navigate",
-          "target": "/produtos"
+          "target": "/products"
         },
         {
-          "label": "Software sob demanda",
-          "type": "navigate",
-          "target": "/software-sob-demanda"
+          "label": "Sobre nós",
+          "type": "scroll",
+          "target": "aboutus"
         },
         {
           "label": "Central de Ajuda",

@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Perguntas frequentes",
+  "title": "Dúvidas sobre a consultoria de ERP",
+  "description": "O que saber antes de começar.",
+  "items": [
+    {
+      "question": "Vocês atendem outros ERPs além do Protheus?",
+      "answer": "No momento, não. A consultoria de ERP atende apenas o TOTVS Protheus. Para outros sistemas, podemos avaliar projetos de integração."
+    },
+    {
+      "question": "Já uso o Protheus. Faz sentido contratar uma consultoria?",
+      "answer": "Sim, se há retrabalho, planilhas paralelas, relatórios que ninguém usa ou rotinas lentas. O diagnóstico mostra o que vale ajustar primeiro."
+    },
+    {
+      "question": "Vocês mexem em customizações feitas por outra equipe?",
+      "answer": "Sim. Analisamos o código existente no diagnóstico e indicamos o que manter, corrigir ou substituir."
+    },
+    {
+      "question": "Dá para ligar o Protheus a um aplicativo ou site?",
+      "answer": "Sim. Também desenvolvemos software sob medida, então a mesma equipe pode cuidar do aplicativo e da integração com o ERP."
+    },
+    {
+      "question": "Como é definido o valor?",
+      "answer": "Pelo escopo levantado no diagnóstico. Você recebe uma proposta com as entregas antes de começar."
+    }
+  ],
+  "cta": {
+    "text": "Falar com a equipe",
+    "link": "/contact"
+  }
+}

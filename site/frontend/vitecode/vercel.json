@@ -14,6 +14,12 @@
       "destination": "https://www.emminova.com/:path",
       "permanent": true
     },
+    { "source": "/software-sob-demanda", "destination": "/custom-software", "permanent": true },
+    { "source": "/consultoria-erp", "destination": "/erp-consulting", "permanent": true },
+    { "source": "/consultoria-ciberseguranca", "destination": "/cybersecurity-consulting", "permanent": true },
+    { "source": "/consultoria-ti", "destination": "/it-consulting", "permanent": true },
+    { "source": "/produtos", "destination": "/products", "permanent": true },
+    { "source": "/produtos/:slug", "destination": "/products/:slug", "permanent": true },
     { "source": "/contato", "destination": "/contact", "permanent": true },
     { "source": "/contato/demo", "destination": "/contact", "permanent": true },
     { "source": "/contact/demo", "destination": "/contact", "permanent": true }

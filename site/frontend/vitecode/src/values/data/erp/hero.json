@@ -1,0 +1,21 @@
+{
+  "title": "Consultoria de ERP <br /><span class=\"text-primary\">em TOTVS Protheus.</span>",
+  "description": "Ajudamos sua empresa a implantar, ajustar e integrar o Protheus para que o sistema acompanhe a operação, e não o contrário.",
+  "cta_primary": {
+    "text": "Falar sobre meu Protheus",
+    "link": "/contact"
+  },
+  "cta_secondary": {
+    "text": "Ver o que fazemos",
+    "link": "#techFeatures"
+  },
+  "video_url": "/images/site/erp-estoque.webp",
+  "media_alt": "Centro de distribuição com prateleiras de estoque",
+  "bg_images": [
+    "/images/site/indicadores.webp",
+    "/images/site/consultoria-reuniao.webp",
+    "/images/site/planejamento.webp",
+    "/images/site/levantamento.webp"
+  ],
+  "text_align": "left"
+}

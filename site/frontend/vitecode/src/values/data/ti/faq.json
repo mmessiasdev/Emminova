@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Perguntas frequentes",
+  "title": "Dúvidas sobre a consultoria de TI",
+  "description": "Para quem tem equipe interna e para quem ainda não tem.",
+  "items": [
+    {
+      "question": "Já tenho uma equipe de TI. A consultoria substitui essa equipe?",
+      "answer": "Não. Trabalhamos junto com ela, trazendo planejamento, conhecimento específico e apoio em projetos."
+    },
+    {
+      "question": "Não tenho equipe de TI. Vocês atendem?",
+      "answer": "Sim. Começamos pelo diagnóstico e indicamos o que pode ser resolvido por nós, por fornecedores ou por alguém da sua empresa."
+    },
+    {
+      "question": "Como sei se a IA serve para a minha empresa?",
+      "answer": "Olhamos para tarefas repetitivas, com muito texto ou muitos dados. Se não houver ganho claro, dizemos isso no diagnóstico."
+    },
+    {
+      "question": "A automação funciona com os sistemas que já uso?",
+      "answer": "Na maioria dos casos, sim, quando o sistema oferece API ou outra forma de trocar dados. Verificamos isso antes de propor."
+    },
+    {
+      "question": "E a segurança?",
+      "answer": "Temos uma consultoria dedicada à cibersegurança de software, infraestrutura e TI, que pode ser combinada com esta."
+    }
+  ],
+  "cta": {
+    "text": "Falar com a equipe",
+    "link": "/contact"
+  }
+}

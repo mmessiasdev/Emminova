@@ -1,0 +1,37 @@
+{
+  "title": "O que desenvolvemos sob medida",
+  "description": "Do módulo que falta em um sistema existente ao software criado do zero.",
+  "items": [
+    {
+      "icon": "AppWindow",
+      "title": "Sistemas web",
+      "description": "Painéis, portais e plataformas para organizar a operação e atender clientes."
+    },
+    {
+      "icon": "Smartphone",
+      "title": "Aplicativos Android e iOS",
+      "description": "Apps para a equipe de campo, para clientes ou para parceiros."
+    },
+    {
+      "icon": "Plug",
+      "title": "Integrações",
+      "description": "Conexão entre o ERP e os outros sistemas que a empresa já usa."
+    },
+    {
+      "icon": "Workflow",
+      "title": "Automações com IA",
+      "description": "Fluxos que assumem tarefas repetitivas e reduzem erros manuais."
+    },
+    {
+      "icon": "Boxes",
+      "title": "Adaptação de soluções prontas",
+      "description": "Partimos de um produto nosso e desenvolvemos só o que falta: módulos, integrações e a sua marca."
+    },
+    {
+      "icon": "RefreshCw",
+      "title": "Suporte e evolução",
+      "description": "Depois do lançamento, acompanhamos o uso e seguimos melhorando o sistema."
+    }
+  ],
+  "stats": []
+}

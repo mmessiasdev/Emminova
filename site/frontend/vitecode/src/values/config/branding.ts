@@ -5,7 +5,7 @@ export const defaultLandingSchematicVariant: LandingSchematicVariant = "fiber";
 
 /** Landing de um segmento, servida em um domínio (`url`) ou rota (`route`) próprios. */
 export type LandingSegmentConfig = {
-  url: string;
+  url: string; // vazio: só pela rota
   path: string; // pasta dos JSON em src/values, ex.: "data/energy"
   route?: string;
   princialRoute?: string;
@@ -21,8 +21,14 @@ export const branding = {
   logo: "/logo.png",
   loginRoute: "/login",
   primaryButtomHeader: "", // Rota de cadastro; vazio usa o padrão "/signup"
-  // Landings por segmento. Vazio: todos os domínios usam src/values/data.
-  url_landing_types: {} as Record<string, LandingSegmentConfig>,
+  // Landings por rota, além da principal ("/", em src/values/data). Cada pasta tem só os JSON
+  // que mudam; os demais vêm de src/values/data. O SEO de cada rota fica no seo.json.
+  url_landing_types: {
+    software: { url: "", path: "data/software", route: "/custom-software" },
+    erp: { url: "", path: "data/erp", route: "/erp-consulting" },
+    ciberseguranca: { url: "", path: "data/ciberseguranca", route: "/cybersecurity-consulting" },
+    ti: { url: "", path: "data/ti", route: "/it-consulting" },
+  } as Record<string, LandingSegmentConfig>,
   appStoreUrl: "",
   playStoreUrl: "https://play.google.com/apps/testing/com.emminova.EmmiChat",
   colors: {

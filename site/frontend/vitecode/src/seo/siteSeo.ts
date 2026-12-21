@@ -1,7 +1,7 @@
 import { escapeHtml, findSeoPage, type SeoConfig } from '../system/landing/seo/seoCore.ts';
 
 /**
- * SEO das páginas próprias do site (produtos e software sob demanda), que ficam fora da landing.
+ * SEO das páginas próprias do site (produtos) e das landings de serviço, que ficam fora da landing.
  * Funções puras, sem DOM e sem aliases: usadas no navegador (SiteSeo.tsx) e no build (seo.plugin.ts).
  */
 
@@ -18,7 +18,18 @@ export interface Product {
   page: { category: string; headline: string; intro: string; features: Entry[]; audience: string[] };
 }
 
+/** Landing de um serviço (services.json). */
+export interface Service {
+  path: string;
+  name: string;
+  /** Texto dos links para a página, igual ao título no Google. */
+  linkText: string;
+  serviceType: string;
+  description: string;
+}
+
 export interface SiteContent {
+  services: Service[];
   products: Product[];
   productsTitle: string;
   productsDescription: string;
@@ -34,15 +45,14 @@ export interface SiteContent {
   };
 }
 
-export const PRODUCTS_PATH = '/produtos';
-export const ON_DEMAND_PATH = '/software-sob-demanda';
+export const PRODUCTS_PATH = '/products';
 export const productPath = (slug: string) => `${PRODUCTS_PATH}/${slug}`;
 
 const normalize = (path: string) => path.split(/[?#]/)[0].replace(/\/+$/, '') || '/';
 const productOf = (path: string, content: SiteContent) =>
   content.products.find((product) => productPath(product.slug) === normalize(path));
 
-/** Schema.org que o núcleo da landing não gera: produtos, serviço sob demanda e trilha de navegação. */
+/** Schema.org que o núcleo da landing não gera: produtos, serviços e trilha de navegação. */
 export function siteStructuredData(path: string, config: SeoConfig, siteUrl: string, content: SiteContent): object[] {
   const route = normalize(path);
   const url = (to: string) => `${siteUrl}${to}`;
@@ -59,17 +69,17 @@ export function siteStructuredData(path: string, config: SeoConfig, siteUrl: str
       item: url(to),
     })),
   });
-  const service = {
+  const serviceData = (service: Service) => ({
     ...context,
     '@type': 'Service',
-    '@id': `${siteUrl}${ON_DEMAND_PATH}#service`,
-    name: content.onDemand.title,
-    serviceType: 'Desenvolvimento de software sob demanda',
-    description: content.onDemand.description,
-    url: url(ON_DEMAND_PATH),
+    '@id': `${url(service.path)}#service`,
+    name: service.name,
+    serviceType: service.serviceType,
+    description: service.description,
+    url: url(service.path),
     areaServed: 'BR',
     provider: organization,
-  };
+  });
   const productList = {
     ...context,
     '@type': 'ItemList',
@@ -89,14 +99,15 @@ export function siteStructuredData(path: string, config: SeoConfig, siteUrl: str
         ...organization,
         '@type': 'Organization',
         description: findSeoPage(config, '/')?.description,
-        knowsAbout: ['Software house', 'Software sob demanda', ...content.products.map((product) => product.page.category)],
+        knowsAbout: ['Software house', ...content.services.map((service) => service.serviceType), ...content.products.map((product) => product.page.category)],
       },
       productList,
-      service,
+      ...content.services.map(serviceData),
     ];
   }
   if (route === PRODUCTS_PATH) return [productList, breadcrumb(['Produtos', PRODUCTS_PATH])];
-  if (route === ON_DEMAND_PATH) return [service, breadcrumb(['Software sob demanda', ON_DEMAND_PATH])];
+  const service = content.services.find((item) => item.path === route);
+  if (service) return [serviceData(service), breadcrumb([service.name, service.path])];
 
   const product = productOf(route, content);
   if (!product) return [];
@@ -132,15 +143,6 @@ export function siteSnapshot(path: string, content: SiteContent): string | null 
       .map((product) => `<li><h2>${anchor(productPath(product.slug), product.name)}</h2>${tag('p', product.description)}</li>`)
       .join('')}</ul>`;
   }
-  if (route === ON_DEMAND_PATH) {
-    const page = content.onDemand;
-    return [
-      tag('h1', page.title), tag('p', page.description),
-      tag('h2', page.servicesTitle), entries(page.services),
-      tag('h2', page.startTitle), tag('p', page.startDescription),
-      tag('h2', page.ctaTitle), tag('p', page.ctaDescription), `<p>${anchor('/contact', 'Pedir proposta')}</p>`,
-    ].join('');
-  }
   const product = productOf(route, content);
   if (!product) return null;
   return [
@@ -157,7 +159,7 @@ export const siteLinks = (content: SiteContent) =>
   `<nav aria-label="Produtos e serviços">${[
     anchor(PRODUCTS_PATH, 'Produtos'),
     ...content.products.map((product) => anchor(productPath(product.slug), product.name)),
-    anchor(ON_DEMAND_PATH, 'Software sob demanda'),
+    ...content.services.map((service) => anchor(service.path, service.linkText)),
     anchor('/contact', 'Contato'),
     anchor('/help', 'Central de Ajuda'),
     anchor('/privacy', 'Política de Privacidade'),

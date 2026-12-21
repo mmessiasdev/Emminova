@@ -1,0 +1,32 @@
+{
+  "title": "Três frentes de proteção",
+  "items": [
+    {
+      "number": "01",
+      "title": "Cibersegurança de software",
+      "label": "Software",
+      "description": "Analisamos sistemas, aplicativos e APIs em busca de falhas de autenticação, permissões, exposição de dados e dependências vulneráveis.",
+      "image": "/images/site/codigo.webp",
+      "imageAlt": "Programador revisando código em um notebook",
+      "imagePos": "right"
+    },
+    {
+      "number": "02",
+      "title": "Cibersegurança de infraestrutura",
+      "label": "Infraestrutura",
+      "description": "Avaliamos servidores, redes, firewalls e nuvem para reduzir serviços expostos, configurações inseguras e sistemas desatualizados.",
+      "image": "/images/site/servidores.webp",
+      "imageAlt": "Racks de servidores com cabeamento de rede",
+      "imagePos": "left"
+    },
+    {
+      "number": "03",
+      "title": "Cibersegurança de TI",
+      "label": "TI",
+      "description": "Organizamos acessos, dispositivos, backups e políticas de uso para que a rotina da equipe não abra portas para ataques.",
+      "image": "/images/site/consultoria-datacenter.webp",
+      "imageAlt": "Profissional de TI com notebook ao lado de um datacenter",
+      "imagePos": "right"
+    }
+  ]
+}

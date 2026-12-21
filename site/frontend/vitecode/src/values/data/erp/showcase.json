@@ -1,0 +1,32 @@
+{
+  "title": "Onde o Protheus costuma travar, e como ajudamos",
+  "items": [
+    {
+      "number": "01",
+      "title": "Processos alinhados ao sistema",
+      "label": "Processos",
+      "description": "Mapeamos como cada área trabalha e ajustamos parâmetros, cadastros e rotinas para o Protheus refletir a operação real.",
+      "image": "/images/site/consultoria-reuniao.webp",
+      "imageAlt": "Consultores revisando processos em uma mesa com notebooks",
+      "imagePos": "right"
+    },
+    {
+      "number": "02",
+      "title": "Protheus conectado aos outros sistemas",
+      "label": "Integrações",
+      "description": "Ligamos o ERP a sites, aplicativos, BI e sistemas de terceiros, para a equipe parar de digitar o mesmo dado duas vezes.",
+      "image": "/images/site/automacao.webp",
+      "imageAlt": "Fluxo de automação conectando sistemas",
+      "imagePos": "left"
+    },
+    {
+      "number": "03",
+      "title": "Relatórios que ajudam a decidir",
+      "label": "Indicadores",
+      "description": "Transformamos os dados do Protheus em relatórios e painéis que gestores conseguem ler sem depender de planilhas paralelas.",
+      "image": "/images/site/indicadores.webp",
+      "imageAlt": "Painel de indicadores com gráficos em um notebook",
+      "imagePos": "right"
+    }
+  ]
+}

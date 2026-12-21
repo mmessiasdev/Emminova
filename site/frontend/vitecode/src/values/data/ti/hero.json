@@ -1,0 +1,21 @@
+{
+  "title": "Consultoria de TI <br /><span class=\"text-primary\">e inteligência artificial.</span>",
+  "description": "Organizamos a tecnologia da sua empresa e colocamos IA e automações onde elas economizam tempo de verdade.",
+  "cta_primary": {
+    "text": "Falar com um consultor",
+    "link": "/contact"
+  },
+  "cta_secondary": {
+    "text": "Ver o que fazemos",
+    "link": "#techFeatures"
+  },
+  "video_url": "/images/site/consultoria-datacenter.webp",
+  "media_alt": "Profissional de TI com notebook ao lado de um datacenter",
+  "bg_images": [
+    "/images/site/rede-cabeamento.webp",
+    "/images/site/automacao.webp",
+    "/images/site/indicadores.webp",
+    "/images/site/inteligencia-artificial.webp"
+  ],
+  "text_align": "left"
+}

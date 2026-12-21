@@ -1,11 +1,11 @@
 {
-  "title": "Um produto pronto ou um software só seu. Vamos conversar?",
+  "title": "Conte o desafio da sua empresa. Vamos conversar?",
   "cta_primary": {
-    "text": "Pedir um software sob demanda",
+    "text": "Falar com a equipe",
     "link": "/contact"
   },
   "cta_secondary": {
-    "text": "Suporte 24h",
-    "link": "/contact"
+    "text": "Ver soluções prontas",
+    "link": "/products"
   }
 }

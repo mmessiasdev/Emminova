@@ -3,10 +3,11 @@ import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { seoPlugin } from "./seo.plugin";
 import { footerProductsPlugin } from "./footer.plugin";
+import { landingSegmentationPlugin } from "./landing-segmentation.plugin";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  plugins: [footerProductsPlugin(), seoPlugin()],
+  plugins: [landingSegmentationPlugin(), footerProductsPlugin(), seoPlugin()],
   server: {
     host: "::",
     port: 8080,

@@ -109,3 +109,35 @@
 #como-funciona button.bg-foreground p {
   color: hsl(var(--foreground) / 0.75);
 }
+
+/*
+ * Menu do topo: o theme1 só mostrava os links depois de rolar a página. Eles são o
+ * caminho entre as landings de serviço, então ficam visíveis desde o início.
+ */
+header > nav > div.opacity-0 {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+/* Com os links visíveis no topo, o cabeçalho precisa de fundo para ser lido sobre a foto. */
+header:has(> nav > div.opacity-0) {
+  background-color: hsl(var(--background) / 0.85);
+  backdrop-filter: blur(12px);
+}
+
+/* Botão do header.json sem texto: não aparece no menu do celular. */
+header button:empty {
+  display: none;
+}
+
+/* No celular o texto do hero fica por cima da foto: véu mais forte e sem o corte no meio. */
+@media (max-width: 1023px) {
+  .h-screen > .w-screen.h-screen > .bg-background\/70 {
+    background-color: hsl(var(--background) / 0.88);
+  }
+
+  .h-screen > .w-screen.h-screen > .w-1\/2.bg-background {
+    display: none;
+  }
+}

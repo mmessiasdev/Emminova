@@ -1,0 +1,37 @@
+{
+  "title": "O que fazemos no Protheus",
+  "description": "No momento, nossa consultoria de ERP é dedicada ao TOTVS Protheus.",
+  "items": [
+    {
+      "icon": "Settings2",
+      "title": "Implantação e parametrização",
+      "description": "Apoio para colocar módulos em uso e ajustar os que já estão ativos."
+    },
+    {
+      "icon": "Code2",
+      "title": "Customizações em ADVPL e TLPP",
+      "description": "Rotinas, pontos de entrada e telas para as regras que o padrão não cobre."
+    },
+    {
+      "icon": "Plug",
+      "title": "Integrações",
+      "description": "Troca de dados entre o Protheus e outros sistemas por APIs e web services."
+    },
+    {
+      "icon": "TrendingUp",
+      "title": "Relatórios e BI",
+      "description": "Consultas, relatórios e painéis com os dados do ERP."
+    },
+    {
+      "icon": "RefreshCw",
+      "title": "Atualização de versão",
+      "description": "Levantamento de impactos, testes e apoio na virada para uma nova versão."
+    },
+    {
+      "icon": "GraduationCap",
+      "title": "Suporte e treinamento",
+      "description": "Atendimento a dúvidas e orientação para quem usa o sistema todos os dias."
+    }
+  ],
+  "stats": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Software sob medida <br /><span class=\"text-primary\">para a sua empresa.</span>",
+  "description": "Desenvolvemos o sistema que sua empresa precisa e não encontra pronto. E, se uma das nossas soluções já resolver, você começa por ela.",
+  "cta_primary": {
+    "text": "Pedir proposta",
+    "link": "/contact"
+  },
+  "cta_secondary": {
+    "text": "Ver soluções prontas",
+    "link": "#produtos"
+  },
+  "video_url": "/images/site/hero.webp",
+  "media_alt": "Equipe de desenvolvimento de software trabalhando em frente aos monitores",
+  "bg_images": [
+    "/images/produtos/emmiplay.webp",
+    "/images/produtos/emmiplace.webp",
+    "/images/produtos/emmilitics.webp",
+    "/images/produtos/benefeer.webp",
+    "/images/produtos/emmimap.webp",
+    "/images/produtos/emmichat.webp",
+    "/images/produtos/emmidoctor.webp",
+    "/images/produtos/emmidocs.webp"
+  ],
+  "text_align": "left"
+}

@@ -1,24 +1,20 @@
 {
   "navLinks": [
     {
-      "label": "Produtos",
-      "href": "#produtos"
+      "label": "Software sob medida",
+      "href": "/custom-software"
     },
     {
-      "label": "Software sob demanda",
-      "href": "/software-sob-demanda"
+      "label": "Consultoria ERP",
+      "href": "/erp-consulting"
     },
     {
-      "label": "Como funciona",
-      "href": "#como-funciona"
+      "label": "Cibersegurança",
+      "href": "/cybersecurity-consulting"
     },
     {
-      "label": "Sobre nós",
-      "href": "#aboutus"
-    },
-    {
-      "label": "Ajuda",
-      "href": "/help"
+      "label": "Consultoria de TI",
+      "href": "/it-consulting"
     }
   ],
   "ctaButtons": {

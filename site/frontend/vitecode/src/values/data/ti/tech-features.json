@@ -1,0 +1,37 @@
+{
+  "title": "No que podemos ajudar",
+  "description": "Do dia a dia da TI aos projetos de inteligência artificial.",
+  "items": [
+    {
+      "icon": "Lightbulb",
+      "title": "Planejamento de TI",
+      "description": "Prioridades, orçamento e escolha de ferramentas de acordo com os objetivos da empresa."
+    },
+    {
+      "icon": "Network",
+      "title": "Infraestrutura e redes",
+      "description": "Avaliação de servidores, rede, equipamentos e conectividade."
+    },
+    {
+      "icon": "Cloud",
+      "title": "Nuvem",
+      "description": "Escolha, migração e revisão de custos de serviços em nuvem."
+    },
+    {
+      "icon": "BrainCircuit",
+      "title": "IA para empresas",
+      "description": "Assistentes, análise de documentos e atendimento com inteligência artificial."
+    },
+    {
+      "icon": "Workflow",
+      "title": "Automação de processos",
+      "description": "Fluxos que conectam sistemas e eliminam tarefas repetitivas."
+    },
+    {
+      "icon": "Headset",
+      "title": "Apoio à equipe interna",
+      "description": "Um time técnico para consultar em decisões, projetos e na relação com fornecedores."
+    }
+  ],
+  "stats": []
+}

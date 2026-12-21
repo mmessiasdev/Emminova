@@ -1,0 +1,37 @@
+{
+  "title": "O que a consultoria cobre",
+  "description": "Contrate uma avaliação pontual ou combine as frentes que sua empresa precisa.",
+  "items": [
+    {
+      "icon": "Bug",
+      "title": "Teste de invasão",
+      "description": "Simulação controlada de ataques a sistemas e redes, com escopo autorizado."
+    },
+    {
+      "icon": "FileSearch",
+      "title": "Revisão de código",
+      "description": "Leitura do código e das dependências em busca de falhas de segurança."
+    },
+    {
+      "icon": "ScanSearch",
+      "title": "Análise de vulnerabilidades",
+      "description": "Verificação de servidores, serviços e aplicações com falhas conhecidas."
+    },
+    {
+      "icon": "KeyRound",
+      "title": "Gestão de acessos",
+      "description": "Revisão de permissões, senhas, contas antigas e autenticação em duas etapas."
+    },
+    {
+      "icon": "DatabaseBackup",
+      "title": "Backup e recuperação",
+      "description": "Avaliação das cópias de segurança e testes de restauração."
+    },
+    {
+      "icon": "Siren",
+      "title": "Resposta a incidentes",
+      "description": "Plano do que fazer, quem acionar e como retomar a operação após um ataque."
+    }
+  ],
+  "stats": []
+}

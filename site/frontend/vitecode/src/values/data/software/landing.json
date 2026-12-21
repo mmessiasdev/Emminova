@@ -1,0 +1,50 @@
+{
+  "path": "/",
+  "theme": "theme1",
+  "font-family": "Plus Jakarta Sans",
+  "sections": {
+    "order": [
+      "hero",
+      "solutionVideo",
+      "socialProof",
+      "products",
+      "showcase",
+      "howItWorks",
+      "techFeatures",
+      "benefits",
+      "testimonials",
+      "download",
+      "pricing",
+      "aboutUs",
+      "faq",
+      "cta"
+    ],
+    "enabled": {
+      "hero": true,
+      "solutionVideo": false,
+      "socialProof": false,
+      "products": true,
+      "showcase": false,
+      "howItWorks": true,
+      "techFeatures": true,
+      "download": false,
+      "benefits": false,
+      "testimonials": true,
+      "pricing": false,
+      "aboutUs": false,
+      "faq": true,
+      "cta": true
+    }
+  },
+  "motion": {
+    "enabled": true,
+    "intensity": "medium"
+  },
+  "media": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fit": "cover"
+  }
+}

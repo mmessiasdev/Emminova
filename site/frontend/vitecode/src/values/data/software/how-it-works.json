@@ -1,0 +1,38 @@
+{
+  "title": "Como criamos seu software",
+  "description": "O desenvolvimento sob medida tem {totalSteps} etapas, da primeira conversa ao sistema em uso pela sua equipe.",
+  "items": [
+    {
+      "id": "01",
+      "icon": "Tv",
+      "title": "Entendemos o problema",
+      "description": "Conversamos com quem vive a operação, levantamos os requisitos e definimos o escopo. Se um dos nossos produtos já resolver, avisamos.",
+      "image": "/images/site/levantamento.webp",
+      "imageAlt": "Equipe da software house analisando requisitos em um notebook"
+    },
+    {
+      "id": "02",
+      "icon": "Link2",
+      "title": "Planejamos com a sua equipe",
+      "description": "Definimos prioridades e entregas. Reuniões semanais mostram o andamento e abrem espaço para ajustes.",
+      "image": "/images/site/planejamento.webp",
+      "imageAlt": "Reunião de planejamento com gráficos e notebooks sobre a mesa"
+    },
+    {
+      "id": "03",
+      "icon": "ListVideo",
+      "title": "Desenvolvemos e testamos",
+      "description": "Construímos o sistema em entregas curtas, testadas a cada etapa, para você validar antes do lançamento.",
+      "image": "/images/site/desenvolvimento.webp",
+      "imageAlt": "Desenvolvedor escrevendo código em vários monitores"
+    },
+    {
+      "id": "04",
+      "icon": "ListVideo",
+      "title": "Lançamos e damos suporte",
+      "description": "Colocamos o software em produção, acompanhamos os primeiros usos e seguimos com suporte e evolução.",
+      "image": "/images/site/suporte.webp",
+      "imageAlt": "Equipe de suporte atendendo com headsets"
+    }
+  ]
+}

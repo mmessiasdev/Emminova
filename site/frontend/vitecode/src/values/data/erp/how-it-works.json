@@ -1,0 +1,34 @@
+{
+  "title": "Como funciona a consultoria de ERP",
+  "description": "Um caminho em {totalSteps} etapas, do diagnóstico ao acompanhamento.",
+  "items": [
+    {
+      "id": "01",
+      "title": "Diagnóstico do ambiente",
+      "description": "Entendemos os módulos em uso, as customizações existentes e as dificuldades de cada área.",
+      "image": "/images/site/levantamento.webp",
+      "imageAlt": "Equipe analisando um sistema em um notebook"
+    },
+    {
+      "id": "02",
+      "title": "Plano de ação",
+      "description": "Definimos prioridades com a sua equipe e apresentamos o que será feito, em que ordem e por quê.",
+      "image": "/images/site/planejamento.webp",
+      "imageAlt": "Reunião de planejamento com gráficos e notebooks sobre a mesa"
+    },
+    {
+      "id": "03",
+      "title": "Execução e testes",
+      "description": "Configuramos, desenvolvemos e validamos em ambiente de testes antes de levar para a produção.",
+      "image": "/images/site/desenvolvimento.webp",
+      "imageAlt": "Desenvolvedor escrevendo código em vários monitores"
+    },
+    {
+      "id": "04",
+      "title": "Acompanhamento",
+      "description": "Orientamos os usuários e acompanhamos os primeiros ciclos com as mudanças em uso.",
+      "image": "/images/site/suporte.webp",
+      "imageAlt": "Equipe de suporte atendendo com headsets"
+    }
+  ]
+}

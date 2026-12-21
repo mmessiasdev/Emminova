@@ -1,0 +1,34 @@
+{
+  "title": "Como funciona a consultoria de TI",
+  "description": "São {totalSteps} etapas, com a sua equipe participando das decisões.",
+  "items": [
+    {
+      "id": "01",
+      "title": "Diagnóstico",
+      "description": "Conversamos com as áreas e mapeamos sistemas, infraestrutura, custos e problemas recorrentes.",
+      "image": "/images/site/levantamento.webp",
+      "imageAlt": "Equipe analisando um sistema em um notebook"
+    },
+    {
+      "id": "02",
+      "title": "Plano de prioridades",
+      "description": "Apresentamos as ações por impacto e esforço, para você decidir por onde começar.",
+      "image": "/images/site/consultoria-reuniao.webp",
+      "imageAlt": "Consultores montando um plano em uma mesa com notebooks"
+    },
+    {
+      "id": "03",
+      "title": "Implantação",
+      "description": "Executamos as mudanças combinadas ou orientamos sua equipe e seus fornecedores.",
+      "image": "/images/site/rede-cabeamento.webp",
+      "imageAlt": "Cabos conectados a um painel de rede"
+    },
+    {
+      "id": "04",
+      "title": "Acompanhamento",
+      "description": "Medimos o resultado, ajustamos o que for preciso e atualizamos o plano.",
+      "image": "/images/site/indicadores.webp",
+      "imageAlt": "Painel de indicadores com gráficos em um notebook"
+    }
+  ]
+}

@@ -1,21 +1,55 @@
 {
-  "title": "O que desenvolvemos",
-  "description": "Do produto pronto ao sistema criado do zero.",
+  "title": "O que a Emminova faz",
+  "description": "Escolha a área que sua empresa precisa e veja como trabalhamos nela.",
   "items": [
     {
-      "icon": "Monitor",
-      "title": "Sistemas web",
-      "description": "Painéis, portais e plataformas acessados pelo navegador."
+      "icon": "Code2",
+      "title": "Software sob medida",
+      "description": "Sistemas web, aplicativos e integrações desenvolvidos para a rotina da sua empresa, com entregas que você acompanha e valida.",
+      "link": "/custom-software",
+      "wide": true
     },
     {
-      "icon": "GraduationCap",
-      "title": "Aplicativos",
-      "description": "Apps para Android e iOS."
+      "icon": "Boxes",
+      "title": "Soluções próprias",
+      "description": "Oito sistemas prontos para comunicação, vendas, operação, benefícios, mapas, atendimento, saúde e documentação.",
+      "link": "/products"
     },
     {
-      "icon": "Building2",
-      "title": "Integrações",
-      "description": "Conexão com ERP e outros sistemas da empresa."
+      "icon": "ShieldCheck",
+      "title": "Cibersegurança de software",
+      "description": "Análise de sistemas, aplicativos e APIs para encontrar e corrigir falhas de segurança.",
+      "link": "/cybersecurity-consulting"
+    },
+    {
+      "icon": "ServerCog",
+      "title": "Cibersegurança de infraestrutura",
+      "description": "Avaliação de servidores, redes e nuvem, com plano para reduzir a exposição da empresa.",
+      "link": "/cybersecurity-consulting"
+    },
+    {
+      "icon": "KeyRound",
+      "title": "Cibersegurança de TI",
+      "description": "Acessos, dispositivos, backups e políticas para proteger o dia a dia da equipe.",
+      "link": "/cybersecurity-consulting"
+    },
+    {
+      "icon": "Settings2",
+      "title": "Consultoria de ERP",
+      "description": "Apoio para implantar, ajustar e integrar o TOTVS Protheus aos processos da empresa.",
+      "link": "/erp-consulting"
+    },
+    {
+      "icon": "MonitorCog",
+      "title": "Consultoria de TI",
+      "description": "Diagnóstico, planejamento e organização da tecnologia que sustenta a operação.",
+      "link": "/it-consulting"
+    },
+    {
+      "icon": "BrainCircuit",
+      "title": "IA e automações",
+      "description": "Inteligência artificial e fluxos automáticos para tirar tarefas repetitivas da sua equipe.",
+      "link": "/it-consulting"
     }
   ],
   "stats": []

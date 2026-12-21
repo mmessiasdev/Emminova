@@ -1,0 +1,21 @@
+{
+  "title": "Consultoria de <br /><span class=\"text-primary\">cibersegurança.</span>",
+  "description": "Encontramos os pontos fracos do seu software, da sua infraestrutura e da sua TI e ajudamos a corrigi-los antes que virem um incidente.",
+  "cta_primary": {
+    "text": "Pedir uma avaliação",
+    "link": "/contact"
+  },
+  "cta_secondary": {
+    "text": "Ver as três frentes",
+    "link": "#showcase"
+  },
+  "video_url": "/images/site/seguranca-cadeado.webp",
+  "media_alt": "Cadeado sobre o teclado de um notebook",
+  "bg_images": [
+    "/images/site/servidores.webp",
+    "/images/site/rede-cabeamento.webp",
+    "/images/site/codigo.webp",
+    "/images/site/consultoria-datacenter.webp"
+  ],
+  "text_align": "left"
+}

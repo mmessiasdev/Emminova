@@ -1,0 +1,32 @@
+{
+  "title": "Tecnologia que ajuda, em vez de atrapalhar",
+  "items": [
+    {
+      "number": "01",
+      "title": "TI organizada e planejada",
+      "label": "Consultoria de TI",
+      "description": "Levantamos sistemas, equipamentos, contratos e riscos e montamos um plano com o que resolver agora e o que pode esperar.",
+      "image": "/images/site/planejamento.webp",
+      "imageAlt": "Reunião de planejamento com gráficos e notebooks sobre a mesa",
+      "imagePos": "right"
+    },
+    {
+      "number": "02",
+      "title": "IA aplicada ao trabalho",
+      "label": "Inteligência artificial",
+      "description": "Identificamos onde a IA faz diferença na sua empresa, como atendimento, análise de documentos e apoio à equipe, e colocamos em uso.",
+      "image": "/images/site/inteligencia-artificial.webp",
+      "imageAlt": "Mão robótica e mão humana digitando no mesmo teclado",
+      "imagePos": "left"
+    },
+    {
+      "number": "03",
+      "title": "Automações entre sistemas",
+      "label": "Automação",
+      "description": "Ligamos as ferramentas que você já usa para que cadastros, avisos e relatórios aconteçam sem trabalho manual.",
+      "image": "/images/site/automacao.webp",
+      "imageAlt": "Fluxo de automação conectando sistemas",
+      "imagePos": "right"
+    }
+  ]
+}

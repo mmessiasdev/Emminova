@@ -1,0 +1,34 @@
+{
+  "title": "Como funciona a consultoria",
+  "description": "São {totalSteps} etapas, sempre com autorização e escopo definidos por escrito.",
+  "items": [
+    {
+      "id": "01",
+      "title": "Escopo e autorização",
+      "description": "Definimos juntos o que será avaliado, em quais horários e com quais limites.",
+      "image": "/images/site/consultoria-reuniao.webp",
+      "imageAlt": "Reunião de definição de escopo com notebooks sobre a mesa"
+    },
+    {
+      "id": "02",
+      "title": "Avaliação",
+      "description": "Examinamos o ambiente combinado e registramos cada falha encontrada com evidências.",
+      "image": "/images/site/codigo.webp",
+      "imageAlt": "Programador analisando código em um notebook"
+    },
+    {
+      "id": "03",
+      "title": "Relatório e prioridades",
+      "description": "Entregamos os riscos por gravidade, em linguagem clara para gestores e detalhada para a equipe técnica.",
+      "image": "/images/site/indicadores.webp",
+      "imageAlt": "Painel com gráficos em um notebook"
+    },
+    {
+      "id": "04",
+      "title": "Correção e nova verificação",
+      "description": "Apoiamos as correções e verificamos de novo os pontos tratados.",
+      "image": "/images/site/desenvolvimento.webp",
+      "imageAlt": "Desenvolvedor corrigindo código em vários monitores"
+    }
+  ]
+}

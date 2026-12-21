@@ -1,0 +1,30 @@
+[
+  {
+    "path": "/custom-software",
+    "name": "Software sob medida",
+    "serviceType": "Desenvolvimento de software sob medida",
+    "description": "Desenvolvimento de software sob medida: sistemas web, aplicativos, integrações e automações com IA. Conheça também as soluções prontas da Emminova.",
+    "linkText": "Conheça nossos softwares ou crie um sob medida"
+  },
+  {
+    "path": "/erp-consulting",
+    "name": "Consultoria de ERP",
+    "serviceType": "Consultoria em TOTVS Protheus",
+    "description": "Consultoria de ERP em TOTVS Protheus: implantação, parametrização, customizações em ADVPL, integrações, relatórios e suporte para a sua empresa.",
+    "linkText": "Consultoria de ERP TOTVS Protheus"
+  },
+  {
+    "path": "/cybersecurity-consulting",
+    "name": "Consultoria de cibersegurança",
+    "serviceType": "Consultoria de cibersegurança",
+    "description": "Consultoria de cibersegurança de software, infraestrutura e TI: teste de invasão, revisão de código, análise de vulnerabilidades e gestão de acessos.",
+    "linkText": "Consultoria em Cibersegurança"
+  },
+  {
+    "path": "/it-consulting",
+    "name": "Consultoria de TI",
+    "serviceType": "Consultoria de TI e inteligência artificial",
+    "description": "Consultoria de TI para empresas: diagnóstico, planejamento, infraestrutura, nuvem, inteligência artificial e automação de processos.",
+    "linkText": "Consultoria de TI e automações"
+  }
+]

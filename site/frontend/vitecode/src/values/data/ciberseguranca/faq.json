@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Perguntas frequentes",
+  "title": "Dúvidas sobre cibersegurança",
+  "description": "O que as empresas perguntam antes de uma avaliação.",
+  "items": [
+    {
+      "question": "Qual a diferença entre as três frentes?",
+      "answer": "A de software olha para sistemas, aplicativos e APIs. A de infraestrutura, para servidores, redes e nuvem. A de TI, para acessos, dispositivos, backups e políticas usados pela equipe."
+    },
+    {
+      "question": "A avaliação pode parar meus sistemas?",
+      "answer": "O escopo define horários, limites e o que não pode ser testado. Sempre que possível, usamos um ambiente de testes."
+    },
+    {
+      "question": "Vocês corrigem as falhas ou só entregam o relatório?",
+      "answer": "Podemos fazer os dois. O relatório traz a orientação de correção, e nossa equipe pode executar ou acompanhar os ajustes."
+    },
+    {
+      "question": "Minha empresa é pequena. Preciso disso?",
+      "answer": "Empresas pequenas também são alvo. Uma avaliação inicial mostra o que resolver primeiro, de acordo com o seu orçamento."
+    },
+    {
+      "question": "Vocês avaliam sistemas feitos por outra empresa?",
+      "answer": "Sim, desde que sua empresa tenha autorização para testar o sistema."
+    }
+  ],
+  "cta": {
+    "text": "Falar com a equipe",
+    "link": "/contact"
+  }
+}
