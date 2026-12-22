@@ -419,6 +419,66 @@
           "Empresas que publicam manuais para clientes"
         ]
       }
+    },
+    {
+      "id": "EmmiMoney",
+      "slug": "emmimoney",
+      "name": "EmmiMoney",
+      "description": "App gratuito para acompanhar ações, FIIs, cripto, Tesouro Direto e investimentos no exterior em uma só carteira, com controle de gastos.",
+      "logo": "/images/logos/emmimoney.webp",
+      "image": "/images/produtos/emmimoney.webp",
+      "link": "https://emmimoney.emminova.com",
+      "tags": [
+        "Investimentos",
+        "Finanças pessoais"
+      ],
+      "gallery": [],
+      "documentationUrl": "https://emmimoney.emminova.com/help",
+      "page": {
+        "category": "Finanças pessoais",
+        "headline": "Todos os seus investimentos em uma só carteira",
+        "intro": "O EmmiMoney reúne ações, FIIs, cripto, Tesouro Direto, renda fixa, ações dos EUA e moedas em um só app, com o controle de gastos do mês ao lado. Você registra as operações e o app faz as contas: cotação automática, preço médio, rentabilidade e dividendos. O plano Grátis não pede cartão e funciona no Android e na web.",
+        "features": [
+          {
+            "title": "Carteira consolidada",
+            "description": "Patrimônio atual, total investido, preço médio e rentabilidade de todas as corretoras em um só lugar."
+          },
+          {
+            "title": "Cotação automática",
+            "description": "Os preços são atualizados sozinhos, inclusive o da data de cada compra."
+          },
+          {
+            "title": "Dividendos e proventos",
+            "description": "Veja o que já recebeu e os próximos pagamentos previstos."
+          },
+          {
+            "title": "Controle de gastos e ganhos",
+            "description": "Categorias criadas por você e comparação entre meses para saber para onde vai o dinheiro."
+          },
+          {
+            "title": "Exterior e moedas",
+            "description": "Ações e renda fixa dos EUA, dólar, euro e outras moedas, convertidos para reais."
+          },
+          {
+            "title": "Lucro nas vendas",
+            "description": "Cada venda registra o lucro ou prejuízo realizado e entra no histórico da carteira."
+          },
+          {
+            "title": "Finanças em família",
+            "description": "Dependentes com carteira própria, acompanhados na mesma conta."
+          },
+          {
+            "title": "Sem senha de banco",
+            "description": "O app não pede senha de corretora ou banco e não movimenta dinheiro."
+          }
+        ],
+        "audience": [
+          "Quem investe e ainda controla tudo em planilha",
+          "Investidores com conta em mais de uma corretora",
+          "Quem investe no exterior ou guarda moedas",
+          "Famílias que querem organizar os gastos do mês"
+        ]
+      }
     }
   ]
 }

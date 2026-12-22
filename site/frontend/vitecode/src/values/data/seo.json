@@ -21,7 +21,8 @@
       "https://emmimap.emminova.com",
       "https://emmichat.emminova.com",
       "https://emmidoctor.emminova.com",
-      "https://emmidocs.emminova.com"
+      "https://emmidocs.emminova.com",
+      "https://emmimoney.emminova.com"
     ]
   },
   "pages": [
@@ -48,7 +49,7 @@
     {
       "path": "/products",
       "title": "Produtos da Emminova: sistemas prontos para empresas",
-      "description": "Conheça os produtos da Emminova: EmmiPlay, Emmiplace, Emmilitics, Benefeer, EmmiMap, EmmiChat, Emmidoctor e Emmidocs. Software pronto para sua empresa.",
+      "description": "Conheça os produtos da Emminova: EmmiPlay, Emmiplace, Emmilitics, Benefeer, EmmiMap, EmmiChat, Emmidoctor, Emmidocs e EmmiMoney. Software pronto para sua empresa e para você.",
       "keywords": [
         "produtos Emminova",
         "software pronto para empresas",
@@ -197,6 +198,24 @@
         "organization"
       ],
       "image": "/images/og/emmidocs.jpg"
+    },
+    {
+      "path": "/products/emmimoney",
+      "title": "EmmiMoney: controle grátis de investimentos e gastos | Emminova",
+      "description": "Conheça o EmmiMoney, app gratuito da Emminova para acompanhar ações, FIIs, cripto, Tesouro Direto e exterior em uma só carteira, com controle de gastos.",
+      "keywords": [
+        "EmmiMoney",
+        "controle de investimentos",
+        "carteira de investimentos",
+        "app de controle de gastos",
+        "dividendos"
+      ],
+      "priority": 0.9,
+      "changefreq": "monthly",
+      "structuredData": [
+        "organization"
+      ],
+      "image": "/images/og/emmimoney.jpg"
     },
     {
       "path": "/custom-software",
