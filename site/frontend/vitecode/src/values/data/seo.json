@@ -6,7 +6,7 @@
   "locale": "pt_BR",
   "themeColor": "#7DA8FF",
   "defaultImage": "/images/og/emminova.jpg",
-  "defaultImageAlt": "Emminova, software house de software sob medida e consultoria em tecnologia",
+  "defaultImageAlt": "Emminova, software house e consultoria de tecnologia especializada",
   "organization": {
     "name": "Emminova",
     "logo": "/logo.png",
@@ -28,8 +28,8 @@
   "pages": [
     {
       "path": "/",
-      "title": "Emminova | Software house: software sob medida e consultoria",
-      "description": "Software house brasileira: software sob medida, soluções próprias e consultoria de ERP TOTVS Protheus, cibersegurança, TI, IA e automações.",
+      "title": "Emminova | Software house e consultoria de tecnologia especializada",
+      "description": "Software house e consultoria de tecnologia especializada brasileira: software sob medida, soluções próprias e consultoria de ERP TOTVS Protheus, cibersegurança, TI, IA e automações.",
       "keywords": [
         "software sob medida",
         "software house",
