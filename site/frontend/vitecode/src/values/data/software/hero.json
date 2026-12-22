@@ -7,7 +7,7 @@
   },
   "cta_secondary": {
     "text": "Ver soluções prontas",
-    "link": "#produtos"
+    "link": "/products"
   },
   "video_url": "/images/site/hero.webp",
   "media_alt": "Janelas de código em vidro azul com gráfico, módulos e engrenagem",
