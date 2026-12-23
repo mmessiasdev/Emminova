@@ -268,51 +268,51 @@
       "id": "EmmiChat",
       "slug": "emmichat",
       "name": "EmmiChat",
-      "description": "Automatize o atendimento no WhatsApp com IA, agendamentos e controle de estoque.",
+      "description": "Seus clientes agendam sozinhos pelo WhatsApp e Instagram, com atendimento por IA 24 horas, agendas e controle de estoque.",
       "logo": "/images/logos/emmichat.webp",
       "image": "/images/produtos/emmichat.webp",
       "link": "https://emmichat.emminova.com",
       "tags": [
-        "WhatsApp",
-        "Automação"
+        "Agendamento",
+        "WhatsApp e Instagram"
       ],
       "gallery": [],
       "documentationUrl": "https://docs.emminova.com/docs/7",
       "page": {
-        "category": "Atendimento e automação",
-        "headline": "Atendimento, agenda e vendas automáticas no WhatsApp",
-        "intro": "O EmmiChat atende, agenda e vende pelo WhatsApp enquanto sua equipe cuida do negócio. Os fluxos de conversa seguem o jeito da sua empresa e o estoque fica sob controle no mesmo sistema.",
+        "category": "Agendamento e atendimento",
+        "headline": "Seus clientes agendam sozinhos pelo WhatsApp e Instagram",
+        "intro": "O EmmiChat atende as mensagens com fluxos que podem usar inteligência artificial, oferece só os horários livres, organiza as agendas da equipe e ainda controla o estoque dos seus produtos. Menos tempo no celular, mais tempo atendendo. Toda conta nova tem 7 dias grátis.",
         "features": [
           {
-            "title": "Agendamento automático",
-            "description": "Clientes marcam serviços e consultas a qualquer hora, com confirmação na conversa."
+            "title": "Agendamento 24 horas",
+            "description": "O cliente marca pelo WhatsApp ou Instagram a qualquer hora, sem ninguém da equipe precisar responder."
           },
           {
-            "title": "Fluxos personalizados",
-            "description": "Defina como a IA atende, oferece e conduz cada cliente."
+            "title": "Atendimento com IA",
+            "description": "Com a IA ativada, o robô entende texto livre e leva o cliente a agendar, consultar horários ou falar com a equipe."
           },
           {
-            "title": "Pagamentos na conversa",
-            "description": "Venda e receba pelo WhatsApp."
+            "title": "Agendas e horários",
+            "description": "Várias agendas, com dias, intervalos, duração dos serviços, limite diário e feriados."
+          },
+          {
+            "title": "Caixa de entrada única",
+            "description": "WhatsApp e Instagram no mesmo lugar, e a equipe assume a conversa quando precisar."
           },
           {
             "title": "Estoque por lote e validade",
-            "description": "Rastreie entradas, saídas e vencimentos."
+            "description": "Entradas por lote, saídas por cliente, devoluções e aviso do que está para vencer."
           },
           {
             "title": "Painel de resultados",
-            "description": "Acompanhe faturamento, valor de estoque e desempenho."
-          },
-          {
-            "title": "Web e mobile",
-            "description": "Use no computador ou no celular."
+            "description": "Agendamentos, atendimentos e estoque no celular ou no computador."
           }
         ],
         "audience": [
-          "Clínicas, salões e prestadores de serviço",
-          "Comércios com estoque",
-          "Empresas que vendem pelo WhatsApp",
-          "Equipes de atendimento enxutas"
+          "Salões de beleza e barbearias",
+          "Clínicas e consultórios",
+          "Estúdios e academias",
+          "Outros negócios com hora marcada"
         ]
       }
     },

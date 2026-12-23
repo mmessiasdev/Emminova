@@ -150,13 +150,14 @@
     },
     {
       "path": "/products/emmichat",
-      "title": "EmmiChat: atendimento com IA no WhatsApp | Emminova",
-      "description": "Conheça o EmmiChat, sistema da Emminova para automatizar o atendimento no WhatsApp com IA, agendamentos automáticos, vendas e controle de estoque.",
+      "title": "EmmiChat: agendamento automático pelo WhatsApp e Instagram | Emminova",
+      "description": "Conheça o EmmiChat, da Emminova: seus clientes agendam sozinhos pelo WhatsApp e Instagram, com atendimento por IA 24h, agendas e controle de estoque.",
       "keywords": [
         "EmmiChat",
-        "automação de WhatsApp",
-        "atendimento com IA",
-        "agendamento automático"
+        "agendamento pelo WhatsApp",
+        "agendamento pelo Instagram",
+        "agenda online",
+        "atendimento com IA"
       ],
       "priority": 0.9,
       "changefreq": "monthly",
